@@ -1,0 +1,16 @@
+|       |dátum        |téma|
+|------:|:-----------:|:--:|
+| 1. hét|2017. 09. 14.|Bevezető, áttekintés, aSpice alapok, első feladat kiadás
+| 2. hét|2017. 09. 21.|Agile/Scrum
+| 3. hét|2017. 09. 28.|Napi munka, verziókezeők
+| 4. hét|2017. 10. 05.|Unit Testing
+| 5. hét|2017. 10. 12.|Review
+| 6. hét|2017. 10. 19.|**első demo**/retrospektív, második feladat kiadás
+| 7. hét|2017. 10. 26.|Legacy Code, SOLID
+| 8. hét|2017. 11. 02.|Continous Integration
+| 9. hét|2017. 11. 09.|**második demo**/retrospektív, harmadik feladat kiadás
+|10. hét|2017. 11. 16.|(?)Coding Dojo
+|11. hét|2017. 11. 23.|Rektori/dékáni szünet
+|12. hét|2017. 11. 30.|Összefoglalás, konzultáció, tárgy feedback
+|13. hét|2017. 12. 07.|**harmadik demo**/retrospektív(, Coding Dojo)
+|14. hét|2017. 12. 14.|Zárthelyi dolgozat
