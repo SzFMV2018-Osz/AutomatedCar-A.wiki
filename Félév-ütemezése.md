@@ -2,7 +2,7 @@
 |------:|:-----------:|:--:|
 | 1. hét|2017. 09. 14.|Bevezető, áttekintés, aSpice alapok, első feladat kiadás
 | 2. hét|2017. 09. 21.|Agile/Scrum
-| 3. hét|2017. 09. 28.|Napi munka, verziókezeők
+| 3. hét|2017. 09. 28.|Napi munka, verziókezelők
 | 4. hét|2017. 10. 05.|Unit Testing
 | 5. hét|2017. 10. 12.|Review
 | 6. hét|2017. 10. 19.|**első demo**/retrospektív, második feladat kiadás
