@@ -7,6 +7,9 @@ NetBeanshez ajánlott plugin(-ek): [Git toolbar](http://plugins.netbeans.org/plu
 
 A fejlesztői környezetek rendelkeznek Git integrációval, de a parancssoron kívül grafikus kliensek is [léteznek](https://git-scm.com/downloads/guis), többek között a [GitHub saját asztali kliense](https://desktop.github.com/).
 
+### Tesztlefedettség
+
+[Tesztlefedettség támogatás a fejlesztői eszközökben](https://github.com/SzFMV2017-Osz/AutomatedCar/wiki/Tesztlefedetts%C3%A9g).
 
 ### Maven és a proxy
 
