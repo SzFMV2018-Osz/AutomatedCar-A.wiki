@@ -38,7 +38,7 @@ try {
 - mindig szükséges default ág a swith-case szerkezetben
 - soronként egy utasítás szerepel
 - kerülendő a `return` kulcsszavak halmozása egy metóduson belül
-- kerülendőek a \*-os impotálások
+- kerülendőek a \*-os importálások
 - kerülendő a nem használt importálás
 - új sor kerül a fájl végére
 - az osztály neve megegyezik a fájl nevével
