@@ -1,0 +1,52 @@
+A kód tisztasága, olvashatósága nem csak szemantikai, de szintaktikai értelemben is fontos. Minden nyelvnek megvannak a maga „nyelvtani”, szintaktikai előírásai, amit a fordító be is tartat. Azonban ezen túl megvannak azok az (íratlan) szabályai is, amiket már nem a fordító feladata betartatni.
+
+Ezek olyan kódformázási szabályok, amelyek több szinten lehetnek definiálva. Egyrészt (többé-kevésbé) egyezményesen egy-egy nyelv szintjén (pl. PEP484 Python esetében), aztán lehetnek vállalati esetleg osztály és projekt szinten is.
+Például a [Linux kernelkez tartozó előírások](https://01.org/linuxgraphics/gfx-docs/drm/process/coding-style.html) - többek között - 8 szóköznyi behúzást írnak elő és maximum 80 karakter széles sorokat. A gondolat emögött, hogy maximum három blokk mélységű szerkezet fogadható el, amikor is már a sor 30%-át teszi ki a behúzás. Ennél több behúzás esetén már nem sok hely marad a kódnak.
+
+A Java nyelvhez is van(nak) kódformázási előírás(ok), amelyek egy része teljesen általános. Pl. a csomagnevek kisbetűsek, az osztály nevek mindig nagybetűvel kezdődnek (a fejlesztői környezetek ezt például általánosan számon kérik), a metódusnevek pedig kis betűvel kezdődnek továbbá a szóösszetételeknél nagybetűket használunk pl. `metódusNév`.
+
+Átfogó ajánlást készített még 2000 környékén a Sun, ám ez mára meglehetősen túlhaladott, vagy ilyen a Google által összeállított [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html). 
+Ez viszont helyenként túl specifikus a tárgy kereteihez, így nem egy az egyben ezt használjuk.
+
+# kódformázási előírások
+
+- a behúzást 4 szóköz jelöli (nincs tab a fájlban)
+- nem lehetnek üres blokkok
+- a nyitó kapcsos zárójel a sor végén található
+``` java
+if (condition) {
+    ...
+}
+```
+- a záró kapcsos zárójel kulcsszavakkal azonos sorba helyezendő
+``` java
+try {
+    ...
+} catch (Exception ex) {
+    ...
+} finally {
+    ...
+}
+```
+- minden esetben ki kell tenni a blokkjelölő kapcsos zárójeleket
+- osztályon belül meghatározott sorrendben szerepelnek az elemek
+    1. Class (static) variables. First the public class variables, then protected, then package level (no access modifier), and then private.
+    2. Instance variables. First the public class variables, then protected, then package level (no access modifier), and then private.
+    3. Constructors
+    4. Methods
+- kerülendő az üres utasítás (`;`)
+- mindig szükséges default ág a swith-case szerkezetben
+- soronként egy utasítás szerepel
+- kerülendő a `return` kulcsszavak halmozása egy metóduson belül
+- kerülendőek a \*-os impotálások
+- kerülendő a nem használt importálás
+- új sor kerül a fájl végére
+- az osztály neve megegyezik a fájl nevével
+- az operátorok körül, valamint a vessző és kettőspont után szóköz kerül
+
+# Statikus program analízis
+
+A statikus analízis során a programkód végrehajtása nélkül, többnyire a forráskód elemzésével - automatizáltan - történik kód hibáinak feltárása.[Wikipédia](https://en.wikipedia.org/wiki/Static_program_analysis)
+Ilyen eszköz Java nyelvhez például a nyílt forrású [PMD](https://pmd.github.io/), vagy a [Checkstyle](http://checkstyle.sourceforge.net/). Az utóbbit használjuk.
+
+A [master repó](https://github.com/SzFMV2017-Osz/AutomatedCar) össze lett drótozva a [Codacy-val](https://www.codacy.com/app/pintergreg/AutomatedCar_17Osz/dashboard) és folyamatosan méri a kód minőségét, valamint egy A-tól F-ig tartó skálán [osztályozza](https://support.codacy.com/hc/en-us/articles/207994765-What-are-the-different-Grades-and-how-are-they-calculated-) is (ahol az A a legjobb).
