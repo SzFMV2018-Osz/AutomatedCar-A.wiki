@@ -47,6 +47,8 @@ try {
 # Statikus program analízis
 
 A statikus analízis során a programkód végrehajtása nélkül, többnyire a forráskód elemzésével - automatizáltan - történik kód hibáinak feltárása.[Wikipédia](https://en.wikipedia.org/wiki/Static_program_analysis)
-Ilyen eszköz Java nyelvhez például a nyílt forrású [PMD](https://pmd.github.io/), vagy a [Checkstyle](http://checkstyle.sourceforge.net/). Az utóbbit használjuk, amely figyeli a fentebb leírt formázási ajánlásokat ([teljes szabálylista(http://checkstyle.sourceforge.net/checks.html)]). Ezen túlmenőleg egyéb hibafaktorokat is figyel: magic number-ek alkalmazása, string literál többszöri előfordulása, [Ciklomatikus komplexitás](https://en.wikipedia.org/wiki/Cyclomatic_complexity), túl sok paraméter a metódusban (5), túl hosszú metódus (20 utasítás), túl hosszú sor (120 karakter) valamint a kódban felejtett `TODO` és `FIXME` kommentekre is érzékeny.
+Ilyen eszköz Java nyelvhez például a nyílt forrású [PMD](https://pmd.github.io/), vagy a [Checkstyle](http://checkstyle.sourceforge.net/). 
+
+Az utóbbit használjuk, amely figyeli a fentebb leírt formázási ajánlásokat ([teljes szabálylista](http://checkstyle.sourceforge.net/checks.html)). Ezen túlmenőleg egyéb hibafaktorokat is figyel: magic number-ek alkalmazása, string literál többszöri előfordulása, [Ciklomatikus komplexitás](https://en.wikipedia.org/wiki/Cyclomatic_complexity), túl sok paraméter a metódusban (5), túl hosszú metódus (20 utasítás), túl hosszú sor (120 karakter) valamint a kódban felejtett `TODO` és `FIXME` kommentekre is érzékeny.
 
 A [master repó](https://github.com/SzFMV2017-Osz/AutomatedCar) össze lett drótozva a [Codacy-val](https://www.codacy.com/app/pintergreg/AutomatedCar_17Osz/dashboard) és folyamatosan méri a kód minőségét, valamint egy A-tól F-ig tartó skálán [osztályozza](https://support.codacy.com/hc/en-us/articles/207994765-What-are-the-different-Grades-and-how-are-they-calculated-) is (ahol az A a legjobb).
