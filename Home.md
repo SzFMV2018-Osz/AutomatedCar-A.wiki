@@ -4,11 +4,10 @@
 1. [Felkészülést segítő anyagok](wiki/Felk%C3%A9sz%C3%BCl%C3%A9st-seg%C3%ADt%C5%91-anyagok)
 2. [Git-anyagok](wiki/Git-anyagok)
 3. [Fejlesztői eszközök](wiki/Fejleszt%C5%91i-eszk%C3%B6z%C3%B6k)
-4. [Logolás](wiki/Logol%C3%A1s)
-5. github
-6. [Munkafolyamat](wiki/Munkafolyamat)
-7. [Referencia architektúra](wiki/System-architecture)
-8. [Bemutató videók az egyes funkciókról](https://github.com/SzFMV2017-Osz/AutomatedCar/wiki/Vide%C3%B3k)
-9. Az autó fizikájáról
-10. A virtuális világról
-12. Kód stílus és analízis
+4. github
+5. [Munkafolyamat](wiki/Munkafolyamat)
+6. [Referencia architektúra](wiki/Referencia-architektúra)
+7. [Bemutató videók az egyes funkciókról](wiki/Vide%C3%B3k)
+8. Az autó fizikájáról
+9. A virtuális világról
+10. Kód stílus és analízis
