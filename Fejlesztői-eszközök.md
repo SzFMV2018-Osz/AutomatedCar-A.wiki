@@ -11,6 +11,10 @@ A fejlesztői környezetek rendelkeznek Git integrációval, de a parancssoron k
 
 [Tesztlefedettség támogatás a fejlesztői eszközökben](https://github.com/SzFMV2017-Osz/AutomatedCar/wiki/Tesztlefedetts%C3%A9g).
 
+### Logolás
+
+[Logger használata](https://github.com/SzFMV2017-Osz/AutomatedCar/wiki/Logol%C3%A1s)
+
 ### Maven és a proxy
 
 Ha valaki céges gépen dolgozik előírt proxy mellett, érdemes figyelni arra, hogy [a maven-nek külön kell konfigurálni a proxy-t](https://maven.apache.org/guides/mini/guide-proxies.html).
