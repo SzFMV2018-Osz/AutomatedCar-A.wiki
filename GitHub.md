@@ -21,7 +21,7 @@ Ha a PR el lett fogadva, a feature branch-re nincs már tovább szükség. Le le
 ### Érdekes írások a témában
 
 * [A _fork_ és a _branch_ közötti különbségekről](https://www.gitprime.com/the-definitive-guide-to-forks-and-branches-in-git/)
-* [https://gist.github.com/jbenet/ee6c9ac48068889b0912](a simple git branching model)
+* [a simple git branching model](https://gist.github.com/jbenet/ee6c9ac48068889b0912)
 * [Git branching and forking in the enterprise: why fork?](https://www.atlassian.com/blog/git/git-branching-and-forking-in-the-enterprise-why-fork)
 * [Using the Fork-and-Branch Git Workflow](https://blog.scottlowe.org/2015/01/27/using-fork-branch-git-workflow/)
 * https://stackoverflow.com/a/34343080/4737417
