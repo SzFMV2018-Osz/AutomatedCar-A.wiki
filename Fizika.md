@@ -11,7 +11,16 @@ Szintén hasznos lehet még [ezen írás](http://www.iforce2d.net/b2dtut/top-dow
 
 **Figyelem, ezek lényegesen valósághűbb autó szimulálását tűzték ki célul mint ami itt minimálisan elvárt!**
 
-## Parkoláshoz
+
+## Szenzorok (2. sprint)
+
+![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/camera.png)
+![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/radar.png)
+![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/ultrasonic.png)
+
+[Driver Assistance Systems, an introduction to Adaptive Cruise Control](http://www.eetimes.com/document.asp?doc_id=1272754)
+
+## Parkolás (3. sprint)
 
 1. Bring your car to a stop alongside the car at the front of the space.
 2. Reverse into the space with an S motion.
