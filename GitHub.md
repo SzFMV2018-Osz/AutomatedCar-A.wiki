@@ -6,8 +6,16 @@ Minden hallgató tagja lesz a [SzFMV2017-Osz](https://github.com/SzFMV2017-Osz) 
 Issue-t nem csak feladatra lehet felvenni, kérdésre is, probléma megvitatására is. Ez esetben célszerű megjelölni a `Question` címkével.
 A comment szekciókban élnek az @ jeles említések, ez a mi esetünkben `@usanyo` és `@pintergreg`, ugyanígy működik csapatra is pl. `@SzFMV2017-Osz/team1`, illetve `@SzFMV2017-Osz/staff ` a mi esetünkben. Csapat esetében a csapat valamennyi tagja kap értesítést az hivatkozásról.
 
-## Branching model
+## Branching modell
 
-TODO
+Az „[A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)” című posztban lehet olvasni egy szélesebb körben kedvelt modellről. A félév során használt többé-kevésbé ehhez hasonló.
 
-https://help.github.com/articles/about-pull-requests/
+![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/branching.png)
+
+A `master` branch védett, nem lehet bele commitolni. Nem egy, hanem 4 fejlesztői branch-ünk van (`team1`, ..., `team4`), ezek szintén védettek. Minden feladathoz létre kell hozni egy *feature branch-et*, azon lehet dolgozni. Ha a feladat elkészült, akkor a csapat branchbe lehet *merge-eni*. Ami mivel védett [*pull request-et*](https://help.github.com/articles/about-pull-requests/) (továbbiakban PR) küldeni. A PR lehetőséget biztosít ellenőrzésekre és review-zásra. Csak a teszteken megfelelt PR kerülhet elfogadásra.
+
+Ha egy PR *nem* fogadható el, akkor sem kell a PR-t lezárni, lehet tovább dolgozni a forrás branchen, az új commit-okkal automatikusan frissül a PR is addig míg a teszteknek meg nem felel és elfogadásra nem került.
+
+Ha a PR el lett fogadva, a feature branch-re nincs már tovább szükség. Le lehet törölni és be lehet zárni azt az *issue-t* is, amihez a branch kapcsolódott. Tehát ideálisan minden (nem user-story és kérdés) issue-hoz készül(t) egy branch.
+
+[A _fork_ és a _branch_ közötti különbségekről](https://www.gitprime.com/the-definitive-guide-to-forks-and-branches-in-git/)
