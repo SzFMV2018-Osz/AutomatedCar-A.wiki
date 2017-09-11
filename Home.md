@@ -8,6 +8,6 @@
 5. [Fejlesztői eszközök](wiki/Fejleszt%C5%91i-eszk%C3%B6z%C3%B6k)
 6. [Kódformázás és analízis](wiki/K%C3%B3dform%C3%A1z%C3%A1s)
 7. [Referencia architektúra](wiki/Referencia-architektúra)
-8. Az autó fizikája
-9. A virtuális világ
+8. [A virtuális világ](wiki/A-virtu%C3%A1lis-vil%C3%A1g)
+9. [Az autó fizikája](wiki/Fizika)
 10. [Bemutató videók az egyes funkciókról](wiki/Vide%C3%B3k)
