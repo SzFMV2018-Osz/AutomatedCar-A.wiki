@@ -30,7 +30,7 @@
 * Input: HMI-ről a fentiek.
 * Output: Gyorsulás/lassulás számítása gáz/fék alapján
 * Challenge: 4-es story csapattal egyeztetés a mozgásvektor befolyásolásáról
-* Assignee: [Team9](https://github.com/orgs/SzFMV2017-Osz/teams/team3/members)
+* Assignee: [Team3](https://github.com/orgs/SzFMV2017-Osz/teams/team3/members)
 
 ## 6. Ütközés detekció és mozgásállapot-változás szimuláció
 
