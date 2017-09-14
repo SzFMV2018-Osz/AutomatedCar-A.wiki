@@ -36,7 +36,7 @@
 
 * Input: 2-es és 3-as storyban létrehozott világ
 * Output: Az ütközések detektálása, objektumtípus függőség, új mozgásállapot minden mozgó, ütköző objektumnak
-* Assignee: **None, only in Sprint 2**
+* Assignee: **None, only in [Sprint 2](https://github.com/SzFMV2017-Osz/AutomatedCar/milestone/2)**
 
 ## 7. pálya modelljének megjelenítése az XML "tiles" használatával
 
@@ -50,7 +50,7 @@
 * Input: 3-as story felelőse által előállított objektumok, 2-es story felelőse által létrehozott világ
 * Output: 24 FPS-el frissülő, folyamatos mozgás
 * Challenge: 7-es story csapatával való egyeztetés a rétegek egymásra rajzolásáról
-* Assignee: Ideal for [Team5](https://github.com/orgs/SzFMV2017-Osz/teams/team5/members), but might only be in Sprint2
+* Assignee: Ideal for [Team5](https://github.com/orgs/SzFMV2017-Osz/teams/team5/members), but might only be in [Sprint2](https://github.com/SzFMV2017-Osz/AutomatedCar/milestone/2)
 
 ## 9. Input interface megvalósítása
 
