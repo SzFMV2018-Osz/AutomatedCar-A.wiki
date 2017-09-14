@@ -52,16 +52,16 @@
 * Challenge: 7-es story csapatával való egyeztetés a rétegek egymásra rajzolásáról
 * Assignee: Ideal for [Team5](https://github.com/orgs/SzFMV2017-Osz/teams/team5/members), but might only be in [Sprint2](https://github.com/SzFMV2017-Osz/AutomatedCar/milestone/2)
 
-## 9. Input interface megvalósítása
+## 9. Input interfész megvalósítása
 
 * Input: n.a.
 * Output: PRND váltó(fel-le), gáz, fék, kormány 0->100% skálán, amíg tartják, ha elengedik, vissza, index, billentyűleütés alapján
-* Challenge: mozgásállapotváltozásért felelős csapatokkal egyeztetés az interface-eket illetően
+* Challenge: mozgásállapotváltozásért felelős csapatokkal egyeztetés az interfészeket illetően
 * Assignee: [Team4](https://github.com/orgs/SzFMV2017-Osz/teams/team4/members)
 
 ## 10. Műszerfalon látható paraméterek megvalósítása
 
 * Input: az Ego objektum mozgásállapota, hozzá kapcsolódó adatok
 * Output: Fordulatszám, sebesség, kormány, gáz, fék, sebességváltó állása, irányjelző visszajelző, kocsi pozíció megjelenítése
-* Challenge: 4-es story felelőseivel egyeztetés a fordulatszámról, pozícióról, 9-es csapattal egyeztetés az interface-ekről.
+* Challenge: 4-es story felelőseivel egyeztetés a fordulatszámról, pozícióról, 9-es feladat csapatával egyeztetés az interfészekről.
 * Assignee: [Team6](https://github.com/orgs/SzFMV2017-Osz/teams/team6/members)
