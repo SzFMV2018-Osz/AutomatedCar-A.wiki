@@ -1,6 +1,6 @@
 |       |dátum        |téma|
 |------:|:-----------:|:--:|
-| 1. hét|2017. 09. 14.|Bevezető, áttekintés, aSpice alapok, első feladat kiadás
+| 1. hét|2017. 09. 14.|Bevezető, áttekintés, aSpice alapok, [első feladat kiadás](wiki/Feladatok-1)
 | 2. hét|2017. 09. 21.|Agile/Scrum
 | 3. hét|2017. 09. 28.|Napi munka, verziókezelők
 | 4. hét|2017. 10. 05.|Unit Testing
