@@ -110,7 +110,7 @@ Vagy lehetne már a másik csapattal közösen megoldani ezt, de közös lónak 
 * Elegendő az értékek szöveges kiírása, nem szükséges megcsinálni egy analóg sebesség-, fordulatszámkijelzőt. Csak ha marad rá idő és érdeklődés.
 
 
-## Motor
+## Hajtáslánc
 
 * Input: HMI-ről sebességváltó, gáz- és fékpedál állása
 * Output: Sebességváltó állásától függő mozgásállapot (vagy nem-mozgás) megvalósítása (PRND). Gyorsulás/lassulás számítása gáz/fék alapján.
