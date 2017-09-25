@@ -24,7 +24,7 @@ A konkrét feladatmegoldáshoz az alábbi folyamat az elvárt:
     * no abbreviations
     * no extreme unit lengths
     * talkative names
-    * unambigous code
+    * unambiguous code
 * in short:
     * Easy to understand and maintain
     * Reads like well written prose
