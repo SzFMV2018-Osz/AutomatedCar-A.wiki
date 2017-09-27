@@ -37,6 +37,9 @@ Alább néhány, az interneten az ismert kulcsszavak alapján könnyen (legaláb
 - [Code smells](https://blog.codinghorror.com/code-smells/)
 - [Continuous Integration](https://martinfowler.com/articles/continuousIntegration.html)
 
+## Egyéb
+
+- [Acceptance Test Driven Development (ATDD)](http://www.methodsandtools.com/archive/archive.php?id=72)
 
 ## Ajánlott olvasmányok 
 
