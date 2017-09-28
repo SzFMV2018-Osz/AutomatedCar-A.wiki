@@ -11,6 +11,12 @@ A fejlesztői környezetek rendelkeznek Git integrációval, de a parancssoron k
 
 [Tesztlefedettség támogatás a fejlesztői eszközökben](https://github.com/SzFMV2017-Osz/AutomatedCar/wiki/Tesztlefedetts%C3%A9g).
 
+### Kódformázás
+
+[Checkstyle plugin](https://plugins.jetbrains.com/plugin/1065-checkstyle-idea) beállítása IntelliJ IDEA környezetbe. A plugin telepíthető a plugin managerből majd a következő beállításokra van szükség:
+
+File > Settings > Other Settings > Checkstyle > Configuration File panelen _Add_ és a projekt gyökérben megtalálható `checkstyle.xml` fájlt kell neki megadni (és elnevezni valamiként). Innentől a fejlesztői környezeten belül elérhető a kódminőség-ellenőrzés *valós időben*, warning-okkal jelzi a találatokat.
+
 ### Logolás
 
 [Logger használata](https://github.com/SzFMV2017-Osz/AutomatedCar/wiki/Logol%C3%A1s)
