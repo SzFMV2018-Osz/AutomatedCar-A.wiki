@@ -51,3 +51,4 @@ Sávtartó automatika és táblafelismerő alapjául szolgáló kamera szenzor i
 
 ## 6. task
 
+* szenzor háromszög forgatásának megoldása mind a 10 szenzorra
