@@ -17,11 +17,12 @@ Minden szenzor látómezeje egy háromszög. Tetszőlegesen definiálható háro
 
 Park pilot alapjául szolgáló Ultrasonic Sensor array szimulációjának implementálása. 
 
+* Input: világmodell, a [referencia architektúra](https://github.com/SzFMV2017-Osz/AutomatedCar/wiki/Referencia-architekt%C3%BAra) alapján közvetlen interfész, ezen dolgozik a **Team 1**
 * Assignee: **Team 7**
 
 ### Definition of Done
 
-- [ ] 8 db - elöl/hátul 4-4 - ultrahang szenzor, egyenként 3 méter látótávolsággal, 100 fok látószöggel
+- [ ] 8 db - elöl/hátul 4-4 - ultrahang szenzor, egyenként 3 méter látótávolsággal, 100° látószöggel
 - [ ] A látószög és távolság által meghatározott területen kérjék el az objektumokat
 - [ ] Határozzák meg a legközelebbi (ütközés szempontjából) objektum pozícióját, kiterjedését, távolságát
 
@@ -30,21 +31,27 @@ Park pilot alapjául szolgáló Ultrasonic Sensor array szimulációjának imple
 
 Adaptív sebességtartó, automata vészfékező alapjául szolgáló radar szenzor implementációja
 
+* Input: világmodell, a [referencia architektúra](https://github.com/SzFMV2017-Osz/AutomatedCar/wiki/Referencia-architekt%C3%BAra) alapján közvetlen interfész, ezen dolgozik a **Team 1**
 * Assignee: **Team 8**
 
 ### Definition of Done
 
 - [ ] 1 db, az autó első lökhárítója mögött elhelyezett radar szenzor
-- [ ] A látószög és távolság által meghatározott területen kérjék el az objektumokat
+- [ ] A látószög (60°) és távolság (200m) által meghatározott területen kérjék el az objektumokat
 - [ ] Határozzák meg a legközelebbi, sávon belüli (lateral offset alapján) objektum helyzetét
-- [ ] A látószög 60 fok, a látótávolság 200m
 - [ ] Az automata vészfékező számára releváns objektumok (az autó középvonala felé halad, látjuk) kiválogatása és visszaadása
 
+### Megjegyzések
+
+* A vészfékezőnek majd ki kell tudnia számolni, hogy az akadály akkor is útban lesz-e még mire az autó odaér, ehhez szükséges az útban levő objektum távolsága és pozíciója (relatívan az autóhoz), ez minden ciklusban lefutva előállítja az objektum pl. gyalogos mozgásvektorát
+    * ennek egy fa esetében is működnie kell, csak az nem mozog, mert nem Középföldén vagyunk
+* az ACC-hez el kell tudni dönteni, hogy pl. egy autó a vezérelt autó előtt halad
 
 ## Kamera szenzor implementálása
 
 Sávtartó automatika és táblafelismerő alapjául szolgáló kamera szenzor implementációja. A Sávtartó automatika a nagyobb feladat, ugyanis meg kell tudni határozni a sávot. Az autó előtt levő pályaelemekből kiszámítani, hogy hol vannak a sávot meghatározó vonalak. A sávtartó automatikának arra lesz majd szüksége, hogy az autó közelít-e a sávját meghatározó felfestésekhez.
 
+* Input: világmodell, a [referencia architektúra](https://github.com/SzFMV2017-Osz/AutomatedCar/wiki/Referencia-architekt%C3%BAra) alapján közvetlen interfész, ezen dolgozik a **Team 1**
 * Assignee: **Team 6**
 
 ### Definition of Done
@@ -91,12 +98,12 @@ A szenzor háromszög autóval együttes forgatásának megoldása mind a 10 sze
 A wiki/Fizika cikkében látotthoz hasonlóan meghatározni a háromszögeket (elhelyezni az autón).
 
 * Input: vezérelt autó
-* Output: 10 darab háromszög korrdináta
+* Output: 10 darab háromszög koordináta
 * Assignee: **Team 5**
 
 ### Definition of Done
 
-- [ ] A 10 darab háromszög korrdinátái az autó helyzetétől függően folyamatosan frissülnek
+- [ ] A 10 darab háromszög koordinátái az autó helyzetétől függően folyamatosan frissülnek
 - [ ] debug célra bekapcsolható módon ezek a háromszögek legyen kirajzolhatóak
 - [ ] legyen kapcsolható (debug paraméterrel), hogy melyik szenzorok kerülnek kirajzolásra (kamera, radar, ultrahang szenzorok, mind)
 
