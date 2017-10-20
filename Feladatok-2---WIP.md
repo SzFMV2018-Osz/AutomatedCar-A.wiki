@@ -51,27 +51,58 @@ Sávtartó automatika és táblafelismerő alapjául szolgáló kamera szenzor i
 
 - [ ] 1 db, a szélvédő mögé elhelyezett kamera implementálása
 - [ ] A látószög és távolság által meghatározott területen kérje el az objektumokat
-- [ ] Határozza meg a táblafelismerő, sávtartó szempontjából releváns objektumokat (utak, táblák), pozícióval és távolsággal
+- [ ] Határozza meg a táblafelismerő szempontjából releváns objektumokat (táblákat) pozícióval és távolsággal
+- [ ] Határozza meg a sávtartó szempontjából releváns objektumokat (utak)
+- [ ] Határozza meg a sávot és számítsa ki a sáv változását (pl. kanyarodni fog, merre milyen szögben)
+
+### Megjegyzés
+
+* A kamerának előre kell látnia, ha az út kanyarodni fog, azt is, hogy merre fog kanyarodni és erről a sávtartó automatikának használható információt kellene előállítani
+* A valóságban kiszámolják a pálya görbét, ezt itt oly módon lehetne megoldani, hogy a kanyar út elemekből (mint képekből) ki kell számolni az útelem sugarát, pontosabban sugarait (a 3 felfestés esetében egyet-egyet, ebből kettő határozza meg az autó sávját); az ábrán piros vonalak szemléltetik
+* Továbbá figyelik, hogy az autó hol lesz a következő időpillanatban (pl. másodperc múlva). Az ábrán a kék nyilak szemléltetik és ha ezek metszik a görbéket, akkor a sávtartó automatikának közbe kell avatkoznia (az ábra szerint balra kell kormányozni)
+    * Itt ez nem feladat, de a ráépülő modul megértése miatt itt is leírom. A sáv görbék meghatározása feladat
+
+![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/camera_lanekeeping.png)
 
 
 ## Ütközés detekció és mozgásállapot-változás szimuláció
 
 * Input: világmodell
-* Output: Az ütközések detektálása, objektumtípus függőség, új mozgásállapot minden mozgó, ütköző objektumnak
+* Output: esemény kiváltása ütközések bekövetkezésekor (ez írja le, hogy mik ütköztek); új mozgásállapot minden mozgó, ütköző objektumnak
 * Assignee: **Team 4**
+
+### Definition of Done
+
+- [ ] A vezérelt autó - tereptárgy ütközésének detektálása és esemény kiváltása
+- [ ] A vezérelt autó - NPC-vel való ütközésének detektálása és esemény kiváltása
+- [ ] Ha a vezérelt autó nekimegy egy „stabil” tereptárgynak (pl. fa), akkor álljon meg, érjen véget a játék, egy táblán azonban át tud menni (el tudja sodorni), lassuljon le
+- [ ] Ha a vezérelt autó elüt egy gyalogost, akkor érjen véget a játék
+- [ ] Ha a vezérelt autó nekimegy egy NPC autónak akkor ez legyen rá hatással (lassuljon le)
+
+### Megjegyzések
+
+* Az NPC - NPC ütközés nem fontos, tehát NPC autó ha átmegy a gyalogoson nem kell, hogy kiváltson különösebb reakciót
+* Ugyanígy az NPC - tereptárgy ütközés sem túl magas prioritású, ugyanis ha az NPC jól van szkriptelve, nem fog letérni az útról és nekimenni a fának
+
 
 ## Szenzor háromszög transzformáció
 
 A szenzor háromszög autóval együttes forgatásának megoldása mind a 10 szenzorra.
-A wiki/Fizika cikkében látotthoz hasonlóan meghatározni a háromszögeket
+A wiki/Fizika cikkében látotthoz hasonlóan meghatározni a háromszögeket (elhelyezni az autón).
 
 * Input: vezérelt autó
-* Output:
+* Output: 10 darab háromszög korrdináta
 * Assignee: **Team 5**
 
 ### Definition of Done
 
-- [ ] 
+- [ ] A 10 darab háromszög korrdinátái az autó helyzetétől függően folyamatosan frissülnek
+- [ ] debug célra bekapcsolható módon ezek a háromszögek legyen kirajzolhatóak
+- [ ] legyen kapcsolható (debug paraméterrel), hogy melyik szenzorok kerülnek kirajzolásra (kamera, radar, ultrahang szenzorok, mind)
+
+### Megjegyzés
+
+* A háromszöget kirajzolása lehet sima vonal rajzolással
 
 ## Táblafelismerő rendszer 
 
