@@ -47,6 +47,7 @@ Adaptív sebességtartó, automata vészfékező alapjául szolgáló radar szen
     * ennek egy fa esetében is működnie kell, csak az nem mozog, mert nem Középföldén vagyunk
 * az ACC-hez el kell tudni dönteni, hogy pl. egy autó a vezérelt autó előtt halad
 
+
 ## Kamera szenzor implementálása
 
 Sávtartó automatika és táblafelismerő alapjául szolgáló kamera szenzor implementációja. A Sávtartó automatika a nagyobb feladat, ugyanis meg kell tudni határozni a sávot. Az autó előtt levő pályaelemekből kiszámítani, hogy hol vannak a sávot meghatározó vonalak. A sávtartó automatikának arra lesz majd szüksége, hogy az autó közelít-e a sávját meghatározó felfestésekhez.
@@ -95,7 +96,7 @@ Sávtartó automatika és táblafelismerő alapjául szolgáló kamera szenzor i
 ## Szenzor háromszög transzformáció
 
 A szenzor háromszög autóval együttes forgatásának megoldása mind a 10 szenzorra.
-A wiki/Fizika cikkében látotthoz hasonlóan meghatározni a háromszögeket (elhelyezni az autón).
+A  [wiki/Fizika](https://github.com/SzFMV2017-Osz/AutomatedCar/wiki/Fizika) cikkében látotthoz hasonlóan meghatározni a háromszögeket (elhelyezni az autón).
 
 * Input: vezérelt autó
 * Output: 10 darab háromszög koordináta
