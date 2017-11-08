@@ -1,6 +1,7 @@
 ## Parkolóhely megtalálása
 
 * Input: Ultrahang szenzor
+* Assignee: **Team6**
 
 ### DoD
 
@@ -22,6 +23,7 @@
 ## Sávtartó automatika
 
 * Input: Kamera szenzor, [másik teszt világ](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/resources/lane_keeping_test_world.xml)
+* Assignee: **Team5**
 
 - [ ] 45 foknál enyhébb kanyarodású úton a kocsi a sáv szemmel látható közepén marad
 - [ ] Ha el kell engednie a kontrollt, vizuális figyelmeztetést ad
@@ -47,6 +49,8 @@ Adaptív tempomat funkció megvalósítása - a kiválasztott célobjektum (aut�
 ## Vészfékező
 
 Automata vészfékező rendszer megvalósítása, maximum 9 m/s^2 lassulással
+
+* Assignee: **Team1**
 
 - [ ] Elkerülhető ütközés esetén vizuális figyelmeztetés a sofőrnek
 - [ ] ha a sofőr nem avatkozik közbe, automatikus fékezés (az utolsó pillanatban, ahol az ütközés még elkerülhető)
