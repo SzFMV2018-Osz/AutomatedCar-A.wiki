@@ -21,7 +21,7 @@
 
 ## Sávtartó automatika
 
-* Input: Kamera szenzor
+* Input: Kamera szenzor, [másik teszt világ](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/resources/lane_keeping_test_world.xml)
 
 - [ ] 45 foknál enyhébb kanyarodású úton a kocsi a sáv szemmel látható közepén marad
 - [ ] Ha el kell engednie a kontrollt, vizuális figyelmeztetést ad
