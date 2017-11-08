@@ -1,6 +1,7 @@
 ## Parkolóhely megtalálása
 
 * Input: Ultrahang szenzor
+* Output: megtalált  parkolóhely az autóhoz viszonyítva
 * Assignee: **Team6**
 
 ### DoD
@@ -8,6 +9,8 @@
 - [ ] Indexkapcsoló állása alapján parkolóhely keresés jobbra vagy balra
 - [ ] Autó méretének megfelelő hely beazonosítása
 - [ ] Megtalált parkoló jelzése, külön gombnyomásra parkolás megkezdése
+
+![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/find_parking_place.png)
 
 ## Automata parkolás
 
@@ -20,6 +23,8 @@
 - [ ] Párhuzamos parkolás sikeres
 - [ ] Sofőr beavatkozására (fék, gáz, kormány) kikapcsolás
 
+![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/parking.png)
+
 ## Sávtartó automatika
 
 * Input: Kamera szenzor, [másik teszt világ](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/resources/lane_keeping_test_world.xml)
@@ -30,6 +35,7 @@
 - [ ] Ha újra elérhető a funkció (elhagytuk a kanyart) vizuális indikáció
 - [ ] Van be/kikapcsológomb
 
+![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/camera_lanekeeping.png)
 
 ## Adaptív tempomat
 
@@ -58,3 +64,5 @@ Automata vészfékező rendszer megvalósítása, maximum 9 m/s^2 lassulással
 - [ ] 70 km/h felett figyelmeztetés, hogy az AEB nem tud minden helyzetet kezelni
 - [ ] Nincs nem releváns objektumokra való fékezés (fals pozitív) - pl. szembejövő autó
 - [ ] Gyalogosra, fára, biciklire megáll a kocsi
+
+![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/radar_aeb.png)
