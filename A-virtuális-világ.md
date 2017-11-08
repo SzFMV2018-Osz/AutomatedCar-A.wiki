@@ -48,3 +48,9 @@ A világhoz szükséges elemek [megtalálhatóak itt](https://github.com/SzFMV20
 ## Méretarány
 
 Az XML-ben leírt objektumok koordinátarendszere nem feltétlenül egyezik meg a megjelenítő koordinátarendszerével, ezt figyelembe véve skálázás, vagy viewport kezelés válhat szükségessé.
+
+## Sávtartó automatika tesztelése
+
+A sávtartó automatika nem tesztelhető kanyarokban, ehhez ezért egy alább látható kinézetű pályaszakasz készült. Csak 6°-os és egyenes útszakaszból áll. [Az XML elérhető itt](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/resources/lane_keeping_test_world.xml).
+
+![](https://github.com/SzFMV2017-Osz/documentation/blob/master/lka.png)
