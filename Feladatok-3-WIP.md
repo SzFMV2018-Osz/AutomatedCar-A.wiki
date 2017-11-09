@@ -45,7 +45,7 @@ Adaptív tempomat funkció megvalósítása - a kiválasztott célobjektum (aut�
 
 - [ ] Állítható céltávolság (T jelű gombbal, körkörösen 0.8/1/1.2/1.4 másodperc)
 - [ ] Állítható célsebesség (+/- gombbal, 30-160, 5-ös lépésközzel), és kijelzése
-- [ ] Bekapcsológomb, működő állapotváltás, default célsebesség 30 km/h
+- [ ] Bekapcsológomb, működő állapotváltás, default az aktuális sebesség, de min célsebesség 30 km/h
 - [ ] ha nincs saját sávban autó, a játékos autó tartja a kiválasztott célsebességet
 - [ ] ha saját sávban található autó: a saját jármű felveszi a sebességét, ha lassabb; tartja a kiválasztott sebességet, ha gyorsabb
 - [ ] fékezésre kikapcsol
