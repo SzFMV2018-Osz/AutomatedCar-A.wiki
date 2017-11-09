@@ -66,3 +66,23 @@ Automata vészfékező rendszer megvalósítása, maximum 9 m/s^2 lassulással
 - [ ] Gyalogosra, fára, biciklire megáll a kocsi
 
 ![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/radar_aeb.png)
+
+## Tolatóradar
+
+* Input: hátsó két ultrahang szenzor
+* Assignee: **Team3**
+
+### DoD
+
+- [ ] Csak hátramenetben aktív
+- [ ] figyelmeztetés megjelenítése a műszerfalon
+- [ ] távolság megjelenítése a műszerfalon
+- [ ] a buszon keresztül történik a modulok (tolatóradar és műszerfal) kommunikáció
+
+### Megjegyzés
+
+* A kijelzés 3 fokozatban történik
+    * nincs akadály
+    * közel van akadály (0.8m-en belül)
+    * nagyon közel van akadály (0.4m-en belül)
+* Valami ehhez hasonlóként lehet elképzelni: https://www.youtube.com/watch?v=qZkCoDChS4A
