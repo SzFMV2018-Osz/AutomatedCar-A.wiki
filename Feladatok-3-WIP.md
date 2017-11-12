@@ -8,9 +8,20 @@
 
 - [ ] Indexkapcsoló állása alapján parkolóhely keresés jobbra vagy balra
 - [ ] Autó méretének megfelelő hely beazonosítása
-- [ ] Megtalált parkoló jelzése, külön gombnyomásra parkolás megkezdése
+- [ ] Megtalált parkoló jelzése, a hely információinak buszra írása
+
+### Megjegyzések
+
+* Még a sofőr vezet a parkolóig, megáll az autósor mellett aktiváltja a parkolóhely keresést (kell valami input a billentyűzetről) ekkor továbbra is "emberi" irányítással el kell haladni a parkolóhelyek mellett és ki kell számolni a szabad hely méretét. Amikor megvan az alkalmas hely, akkor visszajelzést kell adni és a hely dimenziót és az autóhoz viszonyított helyzetét le kell tudni írni.
+* Az autónak elérhető a középpontja (továbbá ismert a szélessége és a hosszúsága), a középpont egy megfelelő referenciapont arra, hogy az "autóhoz viszonyítva" legyen leírva a parkolóhely.
+* Ami a parkolóhely hosszát illeti, nem a felfestett parkolóhely hosszát kell lemérni (azt nem is lehet az ultrahang szenzorral), hanem a szabad parkolóhelyet közrefogó két parkoló autó által szabadon hagyott helyet (amely akár két felfestésnyi is lehet).
+* A szabad hely szélessége ha egyéb akadályt - (pózna (`bollard.png`) vagy fa - nem tesztek külön emiatt, támpontként a pályára, akkor a a szenzor látótávolsága, azaz 3 méter.
+* a szabad helyhez egy referenciapontot kell (érdemes) társítani, pl. a helyet leíró téglalap bal felső pontja (ábrán így van) és az autó középpontjának és ennek a pontnak a távolságával (valamint a hely dimenzióival) kielégítően jellemezve van a a parkoló hely.
+    * Ezt pl. egy ParkingPlace osztály elemeként ki kell tenni a buszra valami szignállal. Ennek a leíró osztálynak a felépítéséről tájékoztatni kell a parkolásért felelős csakaptot (**Team7**)
 
 ![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/find_parking_place.png)
+
+![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/parking_place_found.png)
 
 ## Automata parkolás
 
