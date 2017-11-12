@@ -9,6 +9,7 @@
 - [ ] Indexkapcsoló állása alapján parkolóhely keresés jobbra vagy balra
 - [ ] Autó méretének megfelelő hely beazonosítása
 - [ ] Megtalált parkoló jelzése, a hely információinak buszra írása
+- [ ] A parkolóhely megtalálásához szükséges NPC-k példányosítása
 
 ### Megjegyzések
 
@@ -16,7 +17,7 @@
 * Az autónak elérhető a középpontja (továbbá ismert a szélessége és a hosszúsága), a középpont egy megfelelő referenciapont arra, hogy az "autóhoz viszonyítva" legyen leírva a parkolóhely.
 * Ami a parkolóhely hosszát illeti, nem a felfestett parkolóhely hosszát kell lemérni (azt nem is lehet az ultrahang szenzorral), hanem a szabad parkolóhelyet közrefogó két parkoló autó által szabadon hagyott helyet (amely akár két felfestésnyi is lehet).
 * A szabad hely szélessége ha egyéb akadályt - (pózna (`bollard.png`) vagy fa - nem tesztek külön emiatt, támpontként a pályára, akkor a a szenzor látótávolsága, azaz 3 méter.
-* a szabad helyhez egy referenciapontot kell (érdemes) társítani, pl. a helyet leíró téglalap bal felső pontja (ábrán így van) és az autó középpontjának és ennek a pontnak a távolságával (valamint a hely dimenzióival) kielégítően jellemezve van a a parkoló hely.
+* a szabad helyhez egy referenciapontot kell (érdemes) társítani, pl. a helyet leíró téglalap bal felső pontja (ábrán így van) és az autó középpontjával és ezzel a ponttal (ebből számolható a távolság) valamint a hely dimenzióival kielégítően jellemezve van a a parkoló hely.
     * Ezt pl. egy ParkingPlace osztály elemeként ki kell tenni a buszra valami szignállal. Ennek a leíró osztálynak a felépítéséről tájékoztatni kell a parkolásért felelős csakaptot (**Team7**)
 
 ![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/find_parking_place.png)
@@ -26,13 +27,28 @@
 ## Automata parkolás
 
 * Input: parkolóhely
+* Output: parkolási manőver végrehajtása
 * Assignee: **Team7**
 
 ### DoD
 
+- [ ] A parkolás megkezdése külön inputhoz kötött (ehhez -a trigger kiváltásához- lehet kérni a **team4** segítségét)
 - [ ] A kormány és gáz/fék vezérlésével beparkolás a talált helyre
-- [ ] Párhuzamos parkolás sikeres
-- [ ] Sofőr beavatkozására (fék, gáz, kormány) kikapcsolás
+- [ ] Párhuzamos parkolás sikeres (ütközés nélkül megtörténik)
+- [ ] Sofőr beavatkozására (fék, gáz, kormány) kikapcsolás (megszűnik a szkriptelt vezérlés)
+
+### Megjegyzések
+
+* A parkolóhelyet pl. egy ParkingPlace leíró objektumként kapjátok meg a buszon keresztül.
+    * Ez tartalmazza az autó referenciapontját (középpont) és a pakolóhelyet leíró négyzet referenciapontját (várhatóan bal felső pontja - egyeztetés a **Team6**-al) ezekből számítható a távolságuk.
+    * Szintén tartalmazza a szabad hely dimenzióit
+* (Ha más nem próbálgatásos módszerrel) ki kell tapasztalni, hogy a szükséges "párhuzamos parkolás" manőver hogyan vihető végbe a vezérelt autó irányítószerveivel, majd ezt le kell szkriptelni.
+* Az NPC autók példányosítása legalább annyira ide tartozik mint a **Team6**-hoz, bár a manőver elvben legalábbis azok nélkül is leprogramozható
+    * Ugyanakkor az NPC autók hiánya nem számít _vis major_-nak.
+* A programozott vezérlést a buszon keresztül kapott szabad helyet leíró adatok függvényében kell elindítani
+    * ha szükséges az autóval tolatni is kell
+
+![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/parking_place_found.png)
 
 ![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/parking.png)
 
@@ -41,10 +57,18 @@
 * Input: Kamera szenzor, [másik teszt világ](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/resources/lane_keeping_test_world.xml)
 * Assignee: **Team5**
 
+- [ ] A sávtartó automatika tesztelésére szolgáló pálya használhatóvá tétele
 - [ ] 45 foknál enyhébb kanyarodású úton a kocsi a sáv szemmel látható közepén marad
-- [ ] Ha el kell engednie a kontrollt, vizuális figyelmeztetést ad
-- [ ] Ha újra elérhető a funkció (elhagytuk a kanyart) vizuális indikáció
+- [ ] Ha el kell engednie a kontrollt (az automatika számára kezelhetetlen forgalmi szituáció következik, pl. éles kanyar, kereszteződés), vizuális figyelmeztetést ad
+- [ ] Ha újra elérhető a funkció (pl. elhagytuk a kanyart) vizuális indikáció (a műszerfalon)
 - [ ] Van be/kikapcsológomb
+
+### Megjegyzések
+
+* Miután a `Main` refaktorálva lett könnyen beilleszthető az a logika, amely eldönti, hogy melyik pályát kell betölteni. A sártartóhoz szükséges pálya nem lehet alapértelmezett!
+* Annak eldöntése, hogy az autó letérni készül-e az útról úgy oldható meg, hogy az autó síkját virtuálisan meghosszabbítva figyeljük, hogy ez a "vonal" metszi-e a sávhatároló görbét. Ha igen, akkor jobbról, vagy balról.
+    * Tehát nem azt kell figyelni, hogy az autó metszi-e a sávhatárolót, hanem, hogy metszeni fogja-e.
+* Attól függően kell a kormányállást befolyásolni, hogy mely irányból közelítjük a sávot.
 
 ![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/camera_lanekeeping.png)
 
