@@ -68,6 +68,7 @@
 * Miután a `Main` refaktorálva lett könnyen beilleszthető az a logika, amely eldönti, hogy melyik pályát kell betölteni. A sártartóhoz szükséges pálya nem lehet alapértelmezett!
 * Annak eldöntése, hogy az autó letérni készül-e az útról úgy oldható meg, hogy az autó síkját virtuálisan meghosszabbítva figyeljük, hogy ez a "vonal" metszi-e a sávhatároló görbét. Ha igen, akkor jobbról, vagy balról.
     * Tehát nem azt kell figyelni, hogy az autó metszi-e a sávhatárolót, hanem, hogy metszeni fogja-e.
+    * annak, hogy mennyivel előre kell tekinteni valóságos megvalósítása elvileg sebességfüggő, elfogadható, ha ez az érték konstans pl. 1 vagy 2 egocar hossz.
 * Attól függően kell a kormányállást befolyásolni, hogy mely irányból közelítjük a sávot.
 
 ![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/camera_lanekeeping.png)
@@ -87,6 +88,17 @@ Adaptív tempomat funkció megvalósítása - a kiválasztott célobjektum (aut�
 - [ ] AEB beavatkozásra kikapcsol
 - [ ] Ha speed limitet talál a buszon, azt alkalmazza új célsebességként, amíg a sofőr felül nem írja
 
+### Megjegyzések
+
+* Szabad feltételezni, hogy az NPC kezelés nem, vagy nem időben készül el, lesz elérhető (kerül be a masterba)
+    * Annak ellenére, hogy már úgy ahogy láttuk működni
+* Ezért célszerű a felhasználó/vezető által megadott sebességhez igazodással kezdeni, ennek akkor is működnie kell, ha nincs NPC a pályán
+* A modul olyan triggerekkel vezérelheti az autót mint amilyenek a billentyűlenyomás kezelőtől jönnek (gáz, fék)
+    * de figyelni kell, hogy a tényleges billentyűtől érkező inputok felülírják a funkciót
+
+![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/acc.png)
+
+
 ## Vészfékező
 
 Automata vészfékező rendszer megvalósítása, maximum 9 m/s^2 lassulással
@@ -95,10 +107,16 @@ Automata vészfékező rendszer megvalósítása, maximum 9 m/s^2 lassulással
 
 - [ ] Elkerülhető ütközés esetén vizuális figyelmeztetés a sofőrnek
 - [ ] ha a sofőr nem avatkozik közbe, automatikus fékezés (az utolsó pillanatban, ahol az ütközés még elkerülhető)
-- [ ] az automatikus fékezés mértéke a sebességgel arányos
+- [ ] az automatikus fékezés mértéke a sebességgel arányos, de nem lehet 9 m/s^2-nél nagyobb
 - [ ] 70 km/h felett figyelmeztetés, hogy az AEB nem tud minden helyzetet kezelni
 - [ ] Nincs nem releváns objektumokra való fékezés (fals pozitív) - pl. szembejövő autó
-- [ ] Gyalogosra, fára, biciklire megáll a kocsi
+- [ ] Gyalogosra, fára megáll a kocsi
+
+### Megjegyzések
+
+* A modul olyan triggerekkel vezérelheti az autót mint amilyenek a billentyűlenyomás kezelőtől jönnek (gáz, fék)
+    * de figyelni kell, hogy a tényleges billentyűtől érkező inputok felülírják a funkciót
+    * ha szükséges, konzultáció a **Team4**-el.
 
 ![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/radar_aeb.png)
 
