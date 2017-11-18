@@ -10,7 +10,7 @@ Ez viszont helyenként túl specifikus a tárgy kereteihez, így nem egy az egyb
 
 # kódformázási előírások
 
-Örök kérdés, hogy szóközök vagy tabok jelöljék-e a behúzást. Ma már minden normális editor beállítható úgyis, hogy a tab billentyű szóközöket szúrjon be, amelyik erre (sem) képest azt meg nem használjuk. A kérdés, legalábbis ezen tárgy keretein belül azzal zárult, hogy _mindeni_ szóközöket használ, tabok nem lehetnek a fájlban. Pont. 
+Örök kérdés, hogy szóközök vagy tabok jelöljék-e a behúzást. Ma már minden normális editor beállítható úgyis, hogy a tab billentyű szóközöket szúrjon be, amelyik erre (sem) képest azt meg nem használjuk. A kérdés, legalábbis ezen tárgy keretein belül azzal zárult, hogy _mindenki_ szóközöket használ, tabok nem lehetnek a fájlban. Pont. 
 Egy rövid (nem túl komoly) videó a témában: [Silicon Valley - S03E06](https://youtu.be/SsoOG6ZeyUI)
 
 - a behúzást 4 szóköz jelöli (nincs tab a fájlban)
