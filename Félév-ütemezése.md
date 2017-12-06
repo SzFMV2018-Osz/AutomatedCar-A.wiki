@@ -13,4 +13,4 @@
 |11. hét|2017. 11. 23.|Rektori/dékáni szünet
 |12. hét|2017. 11. 30.|Összefoglalás, konzultáció, tárgy feedback
 |13. hét|2017. 12. 07.|**harmadik demo**/retrospektív(, Coding Dojo)
-|14. hét|2017. 12. 14.|Zárthelyi dolgozat
+|14. hét|2017. 12. 14.|Zárthelyi dolgozat 8:00-tól 9:30-ig, 1.13 _és_ 1.14-es termek
