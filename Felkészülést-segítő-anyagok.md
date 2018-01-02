@@ -30,6 +30,8 @@ Alább néhány, az interneten az ismert kulcsszavak alapján könnyen (legaláb
     - [Refactoring Java Code](http://www.methodsandtools.com/archive/archive.php?id=4)
     - [Refactoring vs. Rewrite](https://www.targetprocess.com/blog/2009/11/refactoring-vs-rewrite/)
 - [S.O.L.I.D.](http://www.codemag.com/article/1001061)
+    - [Core Design Principles for Software Developers by Venkat Subramaniam](https://youtu.be/llGgO74uXMI)
+        - Az egész előadás ajánlott, de a [Single Responsibility](https://www.youtube.com/watch?v=llGgO74uXMI&feature=youtu.be&t=3353) rész különösen, ez olyan 25 perc
 - Legacy Code
     - [What are the key points of Working Effectively with Legacy Code?](http://programmers.stackexchange.com/questions/122014/what-are-the-key-points-of-working-effectively-with-legacy-code)
     - [Working Effectively With Legacy Code](http://www.slideshare.net/nashjain/working-effectively-with-legacy-code-presentation)
