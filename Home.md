@@ -1,5 +1,7 @@
 # Szoftverfejlesztés multinacionális vállalatoknál 2018 tavasz
 
+Az előadások során vetített diák _nem_ kerülnek kiadásra! Ez a wiki szolgál jegyzetként!
+
 0. [A félév ütemezése](wiki/F%C3%A9l%C3%A9v-%C3%BCtemez%C3%A9se)
 1. [Felkészülést segítő anyagok](wiki/Felk%C3%A9sz%C3%BCl%C3%A9st-seg%C3%ADt%C5%91-anyagok)
 2. [Feladatok](wiki/Feladatok)
