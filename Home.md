@@ -12,3 +12,11 @@
 9. [A virtuális világ](wiki/A-virtu%C3%A1lis-vil%C3%A1g)
 10. [Az autó fizikája](wiki/Fizika)
 11. [Bemutató videók az egyes funkciókról](wiki/Vide%C3%B3k)
+
+## Tárgyleírás
+
+A tárgy keretében a hallgató ismeretet szerez az aktuális, multinacionális vállalatoknál folyó szoftverfejlesztési gyakorlatokról. Egy, a teljes féléven át tartó fejlesztési projekt keretében megismerkedhet olyan aktuális témákkal, mint: Clean Code, Test Driven Development, Continuous Integration, Code Review, Version Control, Agile, Software Craftsmanship.
+
+A hallgatók a félév során 4-5 fős csoportokban dolgozva, de közösen készítenek el egy szoftvert az előadásokon bemutatott módszertanok és eszközök segítségével. Ez teljes féléves elköteleződéssel jár a heti néhány órát kitevő – órarendi órán kívüli - csapatmunka iránt.
+
+Minden csoport három sprintet teljesít és egy-egy sprint során a szoftver egy-egy modulját tervezi meg, fejleszti, és integrálja, melyet a csoport együtt mutat be. A tantárgy célja, hogy a hallgatók olyan tapasztalatot szerezzenek, amely egy tipikus multinacionális környezetben előfordul: párhuzamos és komponens alapú szoftverfejlesztés, megrendelő fókusz, határidős fejlesztések, proaktivitás, kommunikációs és szervező készség.
