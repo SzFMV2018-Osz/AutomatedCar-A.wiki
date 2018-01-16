@@ -9,7 +9,7 @@ A fejlesztői környezetek rendelkeznek Git integrációval, de a parancssoron k
 
 ### Tesztlefedettség
 
-[Tesztlefedettség támogatás a fejlesztői eszközökben](https://github.com/SzFMV2017-Osz/AutomatedCar/wiki/Tesztlefedetts%C3%A9g).
+[Tesztlefedettség támogatás a fejlesztői eszközökben](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Tesztlefedetts%C3%A9g).
 
 ### Kódformázás
 
@@ -27,7 +27,7 @@ File > Settings > Other Settings > Checkstyle > Configuration File panelen _Add_
 
 ### Logolás
 
-[Logger használata](https://github.com/SzFMV2017-Osz/AutomatedCar/wiki/Logol%C3%A1s)
+[Logger használata](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Logol%C3%A1s)
 
 ### Maven és a proxy
 

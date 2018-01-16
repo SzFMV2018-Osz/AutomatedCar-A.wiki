@@ -1,16 +1,16 @@
 A félév során a GitHubot használjuk a kód tárolására és a feladatok menedzselésére is.
 GitHub használatához segítség: https://help.github.com/, https://guides.github.com/
 
-Minden hallgató tagja lesz a [SzFMV2017-Osz](https://github.com/SzFMV2017-Osz) szervezetnek (`Organization`), és egy-egy csapatnak (Team1, ..., Team4). Minden csapat külön issue board-dal rendelkezik (`Projects`), ezen kell vezetni a feladatok (`task`) megoldását (részletében lásd [Munkafolyamat](https://github.com/SzFMV2017-Osz/AutomatedCar/wiki/Munkafolyamat)).
+Minden hallgató tagja lesz a [SzFMV2018-Tavasz](https://github.com/SzFMV2018-Tavasz) szervezetnek (`Organization`), és egy-egy csapatnak (Team1, ..., Team4). Minden csapat külön issue board-dal rendelkezik (`Projects`), ezen kell vezetni a feladatok (`task`) megoldását (részletében lásd [Munkafolyamat](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Munkafolyamat)).
 
 Issue-t nem csak feladatra lehet felvenni, kérdésre is, probléma megvitatására is. Ez esetben célszerű megjelölni a `Question` címkével.
-A comment szekciókban élnek az @ jeles említések, ez a mi esetünkben `@usanyo` és `@pintergreg`, ugyanígy működik csapatra is pl. `@SzFMV2017-Osz/team1`, illetve `@SzFMV2017-Osz/staff ` a mi esetünkben. Csapat esetében a csapat valamennyi tagja kap értesítést az hivatkozásról.
+A comment szekciókban élnek az @ jeles említések, ez a mi esetünkben `@usanyo` és `@pintergreg`, ugyanígy működik csapatra is pl. `@SzFMV2018-Tavasz/team1`, illetve `@SzFMV2018-Tavasz/staff ` a mi esetünkben. Csapat esetében a csapat valamennyi tagja kap értesítést az hivatkozásról.
 
 ## Branching modell
 
 Az „[A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)” című posztban lehet olvasni egy szélesebb körben kedvelt modellről. A félév során használt többé-kevésbé ehhez hasonló.
 
-![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/branching.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/branching.png)
 
 A `master` branch védett, nem lehet bele commitolni. Nem egy, hanem 4 fejlesztői branch-ünk van (`team1`, ..., `team4`), ezek szintén védettek. Minden feladathoz létre kell hozni egy *feature branch-et*, azon lehet dolgozni. Ha a feladat elkészült, akkor a csapat branchbe lehet *merge-eni*. Ami mivel védett [*pull request-et*](https://help.github.com/articles/about-pull-requests/) (továbbiakban PR) küldeni. A PR lehetőséget biztosít ellenőrzésekre és review-zásra. Csak a teszteken megfelelt PR kerülhet elfogadásra.
 

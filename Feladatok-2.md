@@ -17,7 +17,7 @@ Minden szenzor látómezeje egy háromszög. Tetszőlegesen definiálható háro
 
 Park pilot alapjául szolgáló Ultrasonic Sensor array szimulációjának implementálása. 
 
-* Input: világmodell, a [referencia architektúra](https://github.com/SzFMV2017-Osz/AutomatedCar/wiki/Referencia-architekt%C3%BAra) alapján közvetlen interfész, ezen dolgozik a **Team 1**
+* Input: világmodell, a [referencia architektúra](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Referencia-architekt%C3%BAra) alapján közvetlen interfész, ezen dolgozik a **Team 1**
 * Assignee: **Team 7**
 
 ### Definition of Done
@@ -31,7 +31,7 @@ Park pilot alapjául szolgáló Ultrasonic Sensor array szimulációjának imple
 
 Adaptív sebességtartó, automata vészfékező alapjául szolgáló radar szenzor implementációja
 
-* Input: világmodell, a [referencia architektúra](https://github.com/SzFMV2017-Osz/AutomatedCar/wiki/Referencia-architekt%C3%BAra) alapján közvetlen interfész, ezen dolgozik a **Team 1**
+* Input: világmodell, a [referencia architektúra](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Referencia-architekt%C3%BAra) alapján közvetlen interfész, ezen dolgozik a **Team 1**
 * Assignee: **Team 8**
 
 ### Definition of Done
@@ -52,7 +52,7 @@ Adaptív sebességtartó, automata vészfékező alapjául szolgáló radar szen
 
 Sávtartó automatika és táblafelismerő alapjául szolgáló kamera szenzor implementációja. A Sávtartó automatika a nagyobb feladat, ugyanis meg kell tudni határozni a sávot. Az autó előtt levő pályaelemekből kiszámítani, hogy hol vannak a sávot meghatározó vonalak. A sávtartó automatikának arra lesz majd szüksége, hogy az autó közelít-e a sávját meghatározó felfestésekhez.
 
-* Input: világmodell, a [referencia architektúra](https://github.com/SzFMV2017-Osz/AutomatedCar/wiki/Referencia-architekt%C3%BAra) alapján közvetlen interfész, ezen dolgozik a **Team 1**
+* Input: világmodell, a [referencia architektúra](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Referencia-architekt%C3%BAra) alapján közvetlen interfész, ezen dolgozik a **Team 1**
 * Assignee: **Team 6**
 
 ### Definition of Done
@@ -70,7 +70,7 @@ Sávtartó automatika és táblafelismerő alapjául szolgáló kamera szenzor i
 * Továbbá figyelik, hogy az autó hol lesz a következő időpillanatban (pl. másodperc múlva). Az ábrán a kék nyilak szemléltetik és ha ezek metszik a görbéket, akkor a sávtartó automatikának közbe kell avatkoznia (az ábra szerint balra kell kormányozni)
     * Itt ez nem feladat, de a ráépülő modul megértése miatt itt is leírom. A sáv görbék meghatározása feladat
 
-![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/camera_lanekeeping.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/camera_lanekeeping.png)
 
 
 ## Ütközés detekció és mozgásállapot-változás szimuláció
@@ -96,7 +96,7 @@ Sávtartó automatika és táblafelismerő alapjául szolgáló kamera szenzor i
 ## Szenzor háromszög transzformáció
 
 A szenzor háromszög autóval együttes forgatásának megoldása mind a 10 szenzorra.
-A  [wiki/Fizika](https://github.com/SzFMV2017-Osz/AutomatedCar/wiki/Fizika) cikkében látotthoz hasonlóan meghatározni a háromszögeket (elhelyezni az autón).
+A  [wiki/Fizika](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Fizika) cikkében látotthoz hasonlóan meghatározni a háromszögeket (elhelyezni az autón).
 
 * Input: vezérelt autó
 * Output: 10 darab háromszög koordináta

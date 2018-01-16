@@ -2,7 +2,7 @@
 
 * Input: generált világot leíró XML
 * Output: objektumlista mérettel, pozícióval, orientációval, típussal
-* Assignee: [Team2](https://github.com/orgs/SzFMV2017-Osz/teams/team2/members)
+* Assignee: [Team2](https://github.com/orgs/SzFMV2018-Tavasz/teams/team2/members)
 
 ### Definition of Done
 
@@ -21,7 +21,7 @@ Vagy lehetne már a másik csapattal közösen megoldani ezt, de közös lónak 
 
 * Input: XML-ből parse-olt objektumlista
 * Output: Modellezett világ; Mozgó/álló, áthajtható, ütközhető, tömeggel, mérettel rendelkező objektumok, koordináta-rendszerben
-* Assignee: [Team1](https://github.com/orgs/SzFMV2017-Osz/teams/team1/members)
+* Assignee: [Team1](https://github.com/orgs/SzFMV2018-Tavasz/teams/team1/members)
 
 ### Definition of Done
 
@@ -39,7 +39,7 @@ Vagy lehetne már a másik csapattal közösen megoldani ezt, de közös lónak 
 * Input: Világmodell
 * Output: Mozgó/álló objektumok, gyalogosok, biciklisek, autók. Szkriptelt útvonalak, mozgások megvalósítása, a megvalósított objektumok a modellbe illesztése
 * Challenge: a világ kialaításának felelősével egyeztetés, NPC objektumok típusairól
-* Assignee: [Team7](https://github.com/orgs/SzFMV2017-Osz/teams/team7/members)
+* Assignee: [Team7](https://github.com/orgs/SzFMV2018-Tavasz/teams/team7/members)
 
 ### Definition of Done
 
@@ -58,7 +58,7 @@ Vagy lehetne már a másik csapattal közösen megoldani ezt, de közös lónak 
 * Input: Objektummodel (modellezett világ)
 * Output: Illeszkedő, résmentes "puzzle" megjelenítése, 24 FPS-el frissülő, folyamatos mozgás
 * Challenge: Az objektumtranszformációk megfelelő végrehajtása, az objektummodellért felelős csapattal egyeztetés az objektumok elérését illetően
-* Assignee: [Team5](https://github.com/orgs/SzFMV2017-Osz/teams/team5/members)
+* Assignee: [Team5](https://github.com/orgs/SzFMV2018-Tavasz/teams/team5/members)
 
 ### Definition of Done
 
@@ -75,7 +75,7 @@ Vagy lehetne már a másik csapattal közösen megoldani ezt, de közös lónak 
 
 * Input: nincs, (illetve a billentyűzet)
 * Output: PRND váltó(fel-le), gáz és fék 0-100 skála, kormányállás tetszőlegesen választott skála index, billentyűleütés alapján
-* Assignee: [Team4](https://github.com/orgs/SzFMV2017-Osz/teams/team4/members)
+* Assignee: [Team4](https://github.com/orgs/SzFMV2018-Tavasz/teams/team4/members)
 
 ### Definition of Done
 
@@ -93,7 +93,7 @@ Vagy lehetne már a másik csapattal közösen megoldani ezt, de közös lónak 
 * Input: az Ego objektum mozgásállapota, hozzá kapcsolódó adatok
 * Output: Fordulatszám, sebesség, kormány, gáz, fék, sebességváltó állása, irányjelző visszajelző, kocsi pozíció megjelenítése (x, y koordináta, az autó rajzolását a vizualizáció végzi, ez egy debug funkció)
 * Challenge: egyeztetés a fordulatszámról, pozícióról, vizualizációról a komponens beépítéséről
-* Assignee: [Team6](https://github.com/orgs/SzFMV2017-Osz/teams/team6/members)
+* Assignee: [Team6](https://github.com/orgs/SzFMV2018-Tavasz/teams/team6/members)
 
 ### Definition of Done
 
@@ -115,7 +115,7 @@ Vagy lehetne már a másik csapattal közösen megoldani ezt, de közös lónak 
 * Input: HMI-ről sebességváltó, gáz- és fékpedál állása
 * Output: Sebességváltó állásától függő mozgásállapot (vagy nem-mozgás) megvalósítása (PRND). Gyorsulás/lassulás számítása gáz/fék alapján.
 * Challenge: Team3-mal egyeztetés a mozgásvektor befolyásolásáról
-* Assignee: [Team8](https://github.com/orgs/SzFMV2017-Osz/teams/team8/members)
+* Assignee: [Team8](https://github.com/orgs/SzFMV2018-Tavasz/teams/team8/members)
 
 ### Definition of Done
 
@@ -131,7 +131,7 @@ Vagy lehetne már a másik csapattal közösen megoldani ezt, de közös lónak 
 * Input: HMI-ről kormányállás, Motor csapattól gyorsulás/lassulás
 * Output: Teljes mozgásvektor meghatározása, ez alapján az egocar pozíciófrissítése a világban.
 * Challenge: Team8-cal csapattal egyeztetés a mozgásvektor befolyásolásáról
-* Assignee: [Team3](https://github.com/orgs/SzFMV2017-Osz/teams/team3/members)
+* Assignee: [Team3](https://github.com/orgs/SzFMV2018-Tavasz/teams/team3/members)
 
 ### Definition of Done
 

@@ -20,9 +20,9 @@
 * a szabad helyhez egy referenciapontot kell (érdemes) társítani, pl. a helyet leíró téglalap bal felső pontja (ábrán így van) és az autó középpontjával és ezzel a ponttal (ebből számolható a távolság) valamint a hely dimenzióival kielégítően jellemezve van a a parkoló hely.
     * Ezt pl. egy ParkingPlace osztály elemeként ki kell tenni a buszra valami szignállal. Ennek a leíró osztálynak a felépítéséről tájékoztatni kell a parkolásért felelős csakaptot (**Team7**)
 
-![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/find_parking_place.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/find_parking_place.png)
 
-![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/parking_place_found.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/parking_place_found.png)
 
 ## Automata parkolás
 
@@ -48,13 +48,13 @@
 * A programozott vezérlést a buszon keresztül kapott szabad helyet leíró adatok függvényében kell elindítani
     * ha szükséges az autóval tolatni is kell
 
-![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/parking_place_found.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/parking_place_found.png)
 
-![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/parking.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/parking.png)
 
 ## Sávtartó automatika
 
-* Input: Kamera szenzor, [másik teszt világ](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/resources/lane_keeping_test_world.xml)
+* Input: Kamera szenzor, [másik teszt világ](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/resources/lane_keeping_test_world.xml)
 * Assignee: **Team5**
 
 - [ ] A sávtartó automatika tesztelésére szolgáló pálya használhatóvá tétele
@@ -71,7 +71,7 @@
     * annak, hogy mennyivel előre kell tekinteni valóságos megvalósítása elvileg sebességfüggő, elfogadható, ha ez az érték konstans pl. 1 vagy 2 egocar hossz.
 * Attól függően kell a kormányállást befolyásolni, hogy mely irányból közelítjük a sávot.
 
-![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/camera_lanekeeping.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/camera_lanekeeping.png)
 
 ## Adaptív tempomat
 
@@ -96,7 +96,7 @@ Adaptív tempomat funkció megvalósítása - a kiválasztott célobjektum (aut�
 * A modul olyan triggerekkel vezérelheti az autót mint amilyenek a billentyűlenyomás kezelőtől jönnek (gáz, fék)
     * de figyelni kell, hogy a tényleges billentyűtől érkező inputok felülírják a funkciót
 
-![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/acc.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/acc.png)
 
 
 ## Vészfékező
@@ -125,7 +125,7 @@ Automata vészfékező rendszer megvalósítása, maximum 9 m/s^2 lassulással
     * de figyelni kell, hogy a tényleges billentyűtől érkező inputok felülírják a funkciót
     * ha szükséges, konzultáció a **Team4**-el.
 
-![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/radar_aeb.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/radar_aeb.png)
 
 ## Tolatóradar
 
@@ -147,4 +147,4 @@ Automata vészfékező rendszer megvalósítása, maximum 9 m/s^2 lassulással
     * nagyon közel van akadály (0.4m-en belül)
 * Valami ehhez hasonlóként lehet elképzelni: https://www.youtube.com/watch?v=qZkCoDChS4A
 
-![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/reverse_radar_system.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/reverse_radar_system.png)

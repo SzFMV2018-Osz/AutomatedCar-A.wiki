@@ -2,7 +2,7 @@ A munka kultúráról egy remek videót tett közzé a Spotify, [megtekinthető 
 
 A konkrét feladatmegoldáshoz az alábbi folyamat az elvárt:
 
-![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/proc1.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/proc1.png)
 
 * User Story:
     * high level description of sprint goal by customer not complete! Never detailed enough!
@@ -11,13 +11,13 @@ A konkrét feladatmegoldáshoz az alábbi folyamat az elvárt:
 * Requirement Specification:
     * what makes the component work as expected basically the Definition of Done for the component
 
-![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/proc2.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/proc2.png)
 
 * Dod: Definition of Done
 
 ## Code Review in details
 
-![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/proc3.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/proc3.png)
 
 * Clean Code:
     * no magic numbers

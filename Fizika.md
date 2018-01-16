@@ -14,9 +14,9 @@ Szintén hasznos lehet még [ezen írás](http://www.iforce2d.net/b2dtut/top-dow
 
 ## Szenzorok (2. sprint)
 
-![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/camera.png)
-![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/radar.png)
-![](https://raw.githubusercontent.com/SzFMV2017-Osz/documentation/master/ultrasonic.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/camera.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/radar.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/ultrasonic.png)
 
 [Driver Assistance Systems, an introduction to Adaptive Cruise Control](http://www.eetimes.com/document.asp?doc_id=1272754)
 
