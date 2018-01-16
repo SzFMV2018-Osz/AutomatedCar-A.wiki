@@ -44,7 +44,7 @@ Alább néhány, az interneten az ismert kulcsszavak alapján könnyen (legaláb
 Ezen anyagok nem képezik részét a ZH-n számon kért ismereteknek, ám úgy gondolom, hogy érdemes elolvasni és elgondolkodni rajtuk mindenkinek, aki a szoftverfejlesztést komolyabban gondolja puszta kreditszerzésnél.
 
 - Behavior Driven Development
-    - Ez a TDD kiterjesztése, lényege, hogy a megrendelővel (és nem is annyira egy menedzserrel, hanem sokkal inkább egy domain szakértőjével) való egyeztetés folyamán, egy strukturált, ám természetes nyelvi szöveggel leírt „szabályok” formájában kerül leírásra az elvárt működés. Ezek alapján aztán a fejlesztő _egy sor tesztet ír_ (szemben a TDD-vel, ahogy egyszerre szigorúan egyet), és a tesztek összességének megfelelő kódot ír
+    - Ez a TDD kiterjesztése, lényege, hogy a megrendelővel (és nem is annyira egy menedzserrel, hanem sokkal inkább egy domain szakértőjével) való egyeztetés folyamán, egy strukturált, ám természetes nyelvi szöveggel leírt „szabályok” formájában kerül leírásra az elvárt működés. Ezek alapján aztán a fejlesztő _több tesztet is ír_ (szemben a TDD-vel, ahogy egyszerre szigorúan egyet), majd a tesztek összességének megfelelő kódot ír
     - https://www.toptal.com/freelance/your-boss-won-t-appreciate-tdd-try-bdd
     - https://en.wikipedia.org/wiki/Behavior-driven_development
     - https://www.agilealliance.org/glossary/bdd/
