@@ -24,6 +24,11 @@
     - amely [hét szabályban](https://chris.beams.io/posts/git-commit/#seven-rules) foglalja össze, hogy mire kell figyelni
     - ugyanez érvényes a Pull Requestek üzenetére is, sőt még akkor sem tilos összefoglalni tömören a PR-ben összegzett funkciók lényegét, ha a commit-ok egyébként teljes mértékben betartják a fenti szabályokat!
 
+## Mikor érdemes commit-olni?
+
+- [When to make a Git Commit](https://dev.to/gonedark/when-to-make-a-git-commit)
+    - a poszthoz tartozó kommenteket is érdemes átfutni...
+
 ## puskák PDF formátumban
 
 - https://education.github.com/git-cheat-sheet-education.pdf
