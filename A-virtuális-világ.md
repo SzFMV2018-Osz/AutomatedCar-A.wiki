@@ -53,7 +53,7 @@ A világhoz szükséges elemek [megtalálhatóak itt](https://github.com/SzFMV20
 
 Az XML-ben leírt objektumok koordinátarendszere nem feltétlenül egyezik meg a megjelenítő koordinátarendszerével, ezt figyelembe véve skálázás, vagy viewport kezelés válhat szükségessé.
 
-A feladat megoldás során jellemzően valóságos mértékegységekben specifikáljuk a feladatot (pl. méter, km/h, m/s^2, stb.) míg az XML és a grafikai elemek értelem szerűen pixellel dolgoznak. Ennek feloldására, illetve az átváltásra az 1m=50px szabályt célszerű használni. Ez egy hozzávetőlegesen arányos érték, amellyel számolni is könnyű.
+A feladat megoldás során jellemzően valóságos mértékegységekben specifikáljuk a feladatot (pl. méter, km/h, m/s^2, stb.) míg az XML és a grafikai elemek értelem szerűen pixellel dolgoznak. Ennek feloldására, illetve az átváltásra az **1m=50px** szabályt célszerű használni. Ez egy hozzávetőlegesen arányos érték, amellyel számolni is könnyű.
 
 ## Sávtartó automatika tesztelése
 
