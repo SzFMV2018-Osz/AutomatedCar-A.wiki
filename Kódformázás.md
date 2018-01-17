@@ -45,7 +45,6 @@ try {
 - kerülendő a `return` kulcsszavak halmozása egy metóduson belül
 - kerülendőek a \*-os importálások
 - kerülendő a nem használt importálás
-- új sor kerül a fájl végére
 - az osztály neve megegyezik a fájl nevével
 - az operátorok körül, valamint a vessző és kettőspont után szóköz kerül
 
