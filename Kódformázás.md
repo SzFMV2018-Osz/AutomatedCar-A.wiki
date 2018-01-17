@@ -1,3 +1,5 @@
+![Code quality](https://imgs.xkcd.com/comics/code_quality.png)
+
 A kód tisztasága, olvashatósága nem csak szemantikai, de szintaktikai értelemben is fontos. Minden nyelvnek megvannak a maga „nyelvtani”, szintaktikai előírásai, amit a fordító be is tartat. Azonban ezen túl megvannak azok az (íratlan) szabályai is, amiket már nem a fordító feladata betartatni.
 
 Ezek olyan kódformázási szabályok, amelyek több szinten lehetnek definiálva. Egyrészt (többé-kevésbé) egyezményesen egy-egy nyelv szintjén (pl. [PEP8](https://www.python.org/dev/peps/pep-0008/) Python esetében), aztán lehetnek vállalati esetleg osztály és projekt szinten is.
@@ -54,4 +56,4 @@ Ilyen eszköz Java nyelvhez például a nyílt forrású [PMD](https://pmd.githu
 
 Az utóbbit használjuk, amely figyeli a fentebb leírt formázási ajánlásokat ([teljes szabálylista](http://checkstyle.sourceforge.net/checks.html)). Ezen túlmenőleg egyéb hibafaktorokat is figyel: magic number-ek alkalmazása, string literál többszöri előfordulása, [Ciklomatikus komplexitás](https://en.wikipedia.org/wiki/Cyclomatic_complexity), túl sok paraméter a metódusban (5), túl hosszú metódus (20 utasítás), túl hosszú sor (120 karakter) valamint a kódban felejtett `TODO` és `FIXME` kommentekre is érzékeny.
 
-A [master repó](https://github.com/SzFMV2018-Tavasz/AutomatedCar) össze lett drótozva a [Codacy-val](https://www.codacy.com/app/pintergreg/AutomatedCar_17Osz/dashboard) és folyamatosan méri a kód minőségét, valamint egy A-tól F-ig tartó skálán [osztályozza](https://support.codacy.com/hc/en-us/articles/207994765-What-are-the-different-Grades-and-how-are-they-calculated-) is (ahol az A a legjobb).
+A [master repó](https://github.com/SzFMV2018-Tavasz/AutomatedCar) össze lett drótozva a [CodaFactorral](https://www.codefactor.io/repository/github/szfmv2018-tavasz/automatedcar) és folyamatosan méri a kód minőségét, valamint egy A-tól F-ig tartó skálán [osztályozza](https://support.codefactor.io/i14-glossary) is (ahol az A a legjobb).
