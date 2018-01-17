@@ -4,16 +4,26 @@
 2. http://learngitbranching.js.org/
     - ez kifejezetten a branchelésre megy rá, szóval nem véletlenül a második!
 
-
 ## Online anyagok
+
+- [Version Control Tutorial](http://smutch.github.io/VersionControlTutorial/)
+    - kezdőknek, az alapoktól
+- [git - the simple guide](http://rogerdudler.github.io/git-guide/)
+    - újrakezdőknek, ismétlés szintű
+- [Git könyv](https://git-scm.com/book/en/v2/)
+    - mindent tartalmaz a gitről
+    - ["git branching in a nutshell"](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell) fejezete viszont minimum ajánlott
+- [Fork szinkronizálása](https://help.github.com/articles/syncing-a-fork/)
+
+### GitHub
 
 - [GitHub oktató anyaga](https://guides.github.com/activities/hello-world/)
 - [Understanding the GitHub Flow](https://guides.github.com/introduction/flow/)
-- [Version Control Tutorial](http://smutch.github.io/VersionControlTutorial/)
-- [git - the simple guide](http://rogerdudler.github.io/git-guide/)
-- [Git könyv](https://git-scm.com/book/en/v2/)
-    - ["git branching in a nutshell" fejezete](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)
-- [Fork szinkronizálása](https://help.github.com/articles/syncing-a-fork/)
+
+### puskák PDF formátumban
+
+- https://education.github.com/git-cheat-sheet-education.pdf
+- https://www.atlassian.com/dms/wac/images/landing/git/atlassian_git_cheatsheet.pdf
 
 ## Commit üzenetekről
 
@@ -23,13 +33,25 @@
     - ez egy hosszabb, példákkal illusztrált írás (angol  nyelven) a jó commit üzenetekről, 
     - amely [hét szabályban](https://chris.beams.io/posts/git-commit/#seven-rules) foglalja össze, hogy mire kell figyelni
     - ugyanez érvényes a Pull Requestek üzenetére is, sőt még akkor sem tilos összefoglalni tömören a PR-ben összegzett funkciók lényegét, ha a commit-ok egyébként teljes mértékben betartják a fenti szabályokat!
+- Egy commit üzenet utólagos megváltoztatása [nem egyszerű](https://help.github.com/articles/changing-a-commit-message/), így eleve írjuk meg korrekten.
+
+### További „iskolák”
+
+- [AngularJS Git Commit Message Conventions](https://github.com/angular/angular/blob/master/CONTRIBUTING.md)
+    - a commit üzenet fejlécét a `<type>(<scope>): <subject>`  szabály szerint követeli meg, ahol [típus](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#type) lehet build, ci, docs, feat, fix, perf, refactor, style és test
+- Egy másik a [Conventional Commits](http://conventionalcommits.org/)
 
 ## Mikor érdemes commit-olni?
 
 - [When to make a Git Commit](https://dev.to/gonedark/when-to-make-a-git-commit)
     - a poszthoz tartozó kommenteket is érdemes átfutni...
 
-## puskák PDF formátumban
+## Pull Request-ek
 
-- https://education.github.com/git-cheat-sheet-education.pdf
-- https://www.atlassian.com/dms/wac/images/landing/git/atlassian_git_cheatsheet.pdf
+- A fentiek igazak a PR üzenetére is!
+- A PR üzenete kötelezően tartalmazza a következőket:
+    - Masterbe küldés esetén melyik csapattól érkezik
+    - Mit javít, a vonatkozó issue-val pl. `#42`
+    - Milyen új funkcionalitást ad a kódhoz, a vonatkozó issue-val pl. `#42`
+    - Milyen viselkedést változtat/tör meg, a vonatkozó issue-val pl. `#42`
+        - ![Workflow](https://imgs.xkcd.com/comics/workflow.png)
