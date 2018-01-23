@@ -16,7 +16,7 @@ A `master` branch védett, nem lehet bele commitolni. Nem egy, hanem több (4) f
 
 **Fontos**: Ha egy PR *nem* fogadható el, akkor sem kell a PR-t lezárni, lehet tovább dolgozni a forrás branchen, az új commit-okkal automatikusan frissül a PR is addig míg a teszteknek meg nem felel és elfogadásra nem került.
 
-Ha a PR el lett fogadva, a feature branch-re nincs már tovább szükség. Le lehet törölni és be lehet zárni azt az *issue-t* is, amihez a branch kapcsolódott. Tehát ideálisan minden (nem user-story és kérdés) issue-hoz készül(t) egy branch.
+Ha a PR el lett fogadva, a feature branch-re nincs már tovább szükség. Le lehet törölni és be kell zárni azt az *issue-t* is, amihez a branch kapcsolódott. Tehát ideálisan minden (nem user-story és kérdés) issue-hoz készül(t) egy branch.
 
 ### Érdekes írások a témában
 
