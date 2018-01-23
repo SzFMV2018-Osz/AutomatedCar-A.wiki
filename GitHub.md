@@ -1,5 +1,10 @@
 A félév során a GitHubot használjuk a kód tárolására és a feladatok menedzselésére is.
-GitHub használatához segítség: https://help.github.com/, https://guides.github.com/
+GitHub használatához segítség:
+
+- https://help.github.com/
+- https://guides.github.com/
+
+***
 
 Minden hallgató tagja lesz a [SzFMV2018-Tavasz](https://github.com/SzFMV2018-Tavasz) szervezetnek (`Organization`), és egy-egy csapatnak (Team1, ..., Team4). Minden csapat külön issue board-dal rendelkezik (`Projects`), ezen kell vezetni a feladatok (`issue`) megoldását (részletében lásd [Munkafolyamat](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Munkafolyamat)).
 
