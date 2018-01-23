@@ -1,10 +1,27 @@
 A félév során a GitHubot használjuk a kód tárolására és a feladatok menedzselésére is.
 GitHub használatához segítség: https://help.github.com/, https://guides.github.com/
 
-Minden hallgató tagja lesz a [SzFMV2018-Tavasz](https://github.com/SzFMV2018-Tavasz) szervezetnek (`Organization`), és egy-egy csapatnak (Team1, ..., Team4). Minden csapat külön issue board-dal rendelkezik (`Projects`), ezen kell vezetni a feladatok (`task`) megoldását (részletében lásd [Munkafolyamat](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Munkafolyamat)).
+Minden hallgató tagja lesz a [SzFMV2018-Tavasz](https://github.com/SzFMV2018-Tavasz) szervezetnek (`Organization`), és egy-egy csapatnak (Team1, ..., Team4). Minden csapat külön issue board-dal rendelkezik (`Projects`), ezen kell vezetni a feladatok (`issue`) megoldását (részletében lásd [Munkafolyamat](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Munkafolyamat)).
 
-Issue-t nem csak feladatra lehet felvenni, kérdésre is, probléma megvitatására is. Ez esetben célszerű megjelölni a `Question` címkével.
-A comment szekciókban élnek az @ jeles említések, ez a mi esetünkben `@ravaszla`, `@usanyo` és `@pintergreg`, ugyanígy működik csapatra is pl. `@SzFMV2018-Tavasz/team1`, illetve `@SzFMV2018-Tavasz/staff ` a mi esetünkben. Csapat esetében a csapat valamennyi tagja kap értesítést az hivatkozásról.
+Issue-t nem csak feladatra lehet felvenni, akár kérdésre is, probléma megvitatására is. Ez esetben célszerű megjelölni a `Question` címkével. 2017 őszétől csapat (`team`) szintű fórummal is rendelkezik a GitHub. A szervezeten belül a csapatok hierarchikus struktúrában vannak. A gyökér az [Everyone](https://github.com/orgs/SzFMV2018-Tavasz/teams/everyone), az összes többi csapat ennek tagja. Az Everyone falára (`discussions`) írt üzeneteket mindenki megkapja. Ezen keresztül fogunk a félév során kurzus szintű közleményeket kiadni, de bárki használhatja kommunikációra. Ugyanilyen üzenőfallal rendelkezik az összes többi csapat is, amelyre szintén bárki írhat. Ha például a Team2-ből szeretné elérni valaki a Team3-at, akkor mindösszesen annyi a dolga, hogy ír a Team3 üzenőfalára. A [Staff](https://github.com/orgs/SzFMV2018-Tavasz/teams/staff) nevű team-en keresztül az oktatókat lehet elérni ugyanilyen módon.
+
+A comment szekciókban is élnek az @ jeles említések, ez a mi esetünkben `@ravaszla`, `@usanyo` és `@pintergreg`, ugyanígy működik csapatra is pl. `@SzFMV2018-Tavasz/team1`, illetve `@SzFMV2018-Tavasz/staff ` a mi esetünkben. Csapat esetében a csapat valamennyi tagja kap értesítést az hivatkozásról.
+
+A GitHub valamennyi elemén használhatóak formázási lehetőségek [Markdown stílusban](https://guides.github.com/features/mastering-markdown/), kód kiemelésre is lehetőség van, amelyet több mint célszerű használni. Ehhez csak a nyelv nevét kell csak a nyitó  ``` jelek után írni:
+
+<pre>
+```python
+def get_random_number():
+    return 4;  # chosen by fair dice roll. guaranteed to be random.
+```
+</pre>
+
+Eredmény:
+
+```python
+def get_random_number():
+    return 4;  # chosen by fair dice roll. guaranteed to be random.
+```
 
 ## Branching modell
 
