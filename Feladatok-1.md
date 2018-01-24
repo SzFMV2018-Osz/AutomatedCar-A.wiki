@@ -68,7 +68,10 @@ Vagy lehetne már a másik csapattal közösen megoldani ezt, de közös lónak 
 
 ### Megjegyzések
 
-* Teljesen járható út, hogy a modell, az XML-ben található koordináta-rendszerrel dolgozik, ebből adódóan minden számolás abban történik, csak a megjelenítés skálázza át. Vagy már beolvasáskor megtörténik egy koordinátatranszformáció és onnantól kezdve minden azon történik. Utóbbi hátránya, hogy a megjelenítéstől (felbontás szinten) teszi függővé a szimulációt.
+* Teljesen járható út, hogy a modell, az XML-ben található koordináta-rendszerrel dolgozik, ebből adódóan minden számolás abban történik, csak a megjelenítés számolja át.
+* A programlaknak az alábbi módon kell kinéznie. A kezdeti kód ezt a felosztást már támogatja, tartalmaz két JPanel-t, ebből a `CourseDisplay`re kell a világ objektumait kirajzolni.
+    ![gui_plan](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/gui_plan.png)
+* Az IntelliJ IDEA GUI Designer-e *nem* használható!
 
 
 ## Irányítás
@@ -104,11 +107,14 @@ Vagy lehetne már a másik csapattal közösen megoldani ezt, de közös lónak 
 - [ ] Megjelenik a sebességváltó állása
 - [ ] Irányjelző visszajelző
 - [ ] Kocsi pozíció megjelenítése (x, y koordináta debug céllal)
+- [ ] Vezetéstámogató funkciók visszajelzései
 
 ### Megjegyzések
 
 * Elegendő az értékek szöveges kiírása, nem szükséges megcsinálni egy analóg sebesség-, fordulatszámkijelzőt. Csak ha marad rá idő és érdeklődés.
-
+* A programlaknak az alábbi módon kell kinéznie. A kezdeti kód ezt a felosztást már támogatja, tartalmaz két JPanel-t, ebből a `Dashboard`re kell a világ objektumait kirajzolni.
+    ![gui_plan](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/gui_plan.png)
+* Az IntelliJ IDEA GUI Designer-e *nem* használható!
 
 ## Hajtáslánc
 
