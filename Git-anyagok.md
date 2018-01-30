@@ -34,6 +34,7 @@
     - amely [hét szabályban](https://chris.beams.io/posts/git-commit/#seven-rules) foglalja össze, hogy mire kell figyelni
     - ugyanez érvényes a Pull Requestek üzenetére is, sőt még akkor sem tilos összefoglalni tömören a PR-ben összegzett funkciók lényegét, ha a commit-ok egyébként teljes mértékben betartják a fenti szabályokat!
 - Egy commit üzenet utólagos megváltoztatása [nem egyszerű](https://help.github.com/articles/changing-a-commit-message/), így eleve írjuk meg korrekten.
+- Ha többen dolgoztok egy módosításon akkor a commit üzenet láblécében tüntessétek föl a [társszerzőket is](https://help.github.com/articles/creating-a-commit-with-multiple-authors/). Lásd még [itt](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Munkafolyamat).
 
 ### További „iskolák”
 
