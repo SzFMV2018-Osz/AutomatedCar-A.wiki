@@ -1,4 +1,4 @@
-Az órák keddenként a BA.F.06-ban vannak, neptun szerint 12:35-14:15 között előadás és 14:25-16:05 között gyakorlat. (Ez az aktuális előadásanyag és az igények szerint módosulhat). A gyakorlat nem labor! 	
+Az órák keddenként a BA.F.06-ban vannak, neptun szerint 12:35-14:15 között előadás és 14:25-16:05 között gyakorlat. (Ezek aránya és a szünet az aktuális előadásanyag és az igények szerint módosulhat). A gyakorlat nem labor! 	
 
 |       |dátum        |előadás|gyakorlat|
 |------:|:-----------:|:-----:|:-------:|
