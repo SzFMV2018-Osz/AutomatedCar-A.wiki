@@ -3,8 +3,8 @@
 Alább néhány, az interneten az ismert kulcsszavak alapján könnyen (legalábbis közepesen nehezen) elérhető link, amiket felhasználtam pl. az előadásokra való felkészülésre, így alkalmasnak tartom őket arra, hogy segítsenek benneteket a ZH-ra készülésben. Természetesen angol nyelven. ;)
 
 - Clean code
-    - [CleanCode intro](http://www.itiseezee.com/?p=64)
-    - [Names](http://www.itiseezee.com/?p=83)
+    - [CleanCode intro](https://web.archive.org/web/20160610035745/http://www.itiseezee.com/?p=64)
+    - [Names](https://web.archive.org/web/20160405060134/http://www.itiseezee.com/?p=83)
     - [Functions](http://www.itiseezee.com/?p=119)
     - [Formatting](http://www.itiseezee.com/?p=131)
 - Verziókövetés
