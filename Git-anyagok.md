@@ -36,6 +36,26 @@
 - Egy commit üzenet utólagos megváltoztatása [nem egyszerű](https://help.github.com/articles/changing-a-commit-message/), így eleve írjuk meg korrekten.
 - Ha többen dolgoztok egy módosításon akkor a commit üzenet láblécében tüntessétek föl a [társszerzőket is](https://help.github.com/articles/creating-a-commit-with-multiple-authors/). Lásd még [itt](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Munkafolyamat).
 
+### Társszerzők
+
+A munkafolyamat alapvetően egyéni munkára van kitalálva, de legkevésbé sem tilos a [pair programming](https://en.wikipedia.org/wiki/Pair_programming) sem. Ilyenkor mindig felvetődik a kérdés, hogy csak az egyik kolléga nevében történhet a commit de mi van a másikkal... A GitHub [bevezetett egy új funkciót](https://github.com/blog/2496-commit-together-with-co-authors) ennek orvoslására. Részletek [elérhetőek itt](https://help.github.com/articles/creating-a-commit-with-multiple-authors/).
+
+Ebben az esetben a commit üzenet törzse után 2 üres sorral elválasztva kell a társszerzőket feltüntetni. Pl.:
+
+```
+Commit message header
+
+Commit message body preceded by an empty line and followed by two empty lines and the trailer.
+
+
+Co-authored-by: name <name@example.com>
+Co-authored-by: another-name <another-name@example.com>"
+```
+
+#### Ímélcím védelme
+
+A GH minden felhasználónak biztosít egy "proxy ímélcímet", hogy titokban tarthassa a címét, ez xxxxxxx+username@users.noreply.github.com szerkezetű, ahogy xxxxxxx egy hétjegyű felhasználói azonosító. Bővebben [itt](https://help.github.com/articles/about-commit-email-addresses/). Ezt is lehet használni, nem csak társszerzőhöz hanem saját címnek is, csak legyen konzisztens! 
+
 ### További „iskolák”
 
 - [AngularJS Git Commit Message Conventions](https://github.com/angular/angular/blob/master/CONTRIBUTING.md)
