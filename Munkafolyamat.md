@@ -1,18 +1,6 @@
 A munka kultúráról egy remek videót tett közzé a Spotify, [megtekinthető itt](https://labs.spotify.com/2014/03/27/spotify-engineering-culture-part-1/).
 
-A munkafolyamat alapvetően egyéni munkára van kitalálva, de legkevésbé sem tilos a [pair programming](https://en.wikipedia.org/wiki/Pair_programming) sem. Ilyenkor mindig felvetődik a kérdés, hogy csak az egyik kolléga nevében történhet a commit de mi van a másikkal... A GitHub [bevezetett egy új funkciót](https://github.com/blog/2496-commit-together-with-co-authors) ennek orvoslására. Részletek [elérhetőek itt](https://help.github.com/articles/creating-a-commit-with-multiple-authors/).
-
-Ebben az esetben a commit üzenet törzse után 2 üres sorral elválasztva kell a társszerzőket feltüntetni. Pl.:
-
-```
-Commit message header
-
-Commit message body preceded by an empty line and followed by two empty lines and the trailer.
-
-
-Co-authored-by: name <name@example.com>
-Co-authored-by: another-name <another-name@example.com>"
-```
+A munkafolyamat alapvetően egyéni munkára van kitalálva, de legkevésbé sem tilos a [pair programming](https://en.wikipedia.org/wiki/Pair_programming) sem. Társszerzők megjelöléséről [itt lehet olvasni](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Git-anyagok#t%C3%A1rsszerz%C5%91k).
 
 A konkrét feladatmegoldáshoz az alábbi folyamat az elvárt:
 
