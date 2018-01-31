@@ -25,6 +25,8 @@ IDEA beállításai alapértelmezetten elvileg megfelelnek az elvárásoknak, í
 
 File > Settings > Other Settings > Checkstyle > Configuration File panelen _Add_ és a projekt gyökérben megtalálható `checkstyle.xml` fájlt kell neki megadni (és elnevezni valamiként). Innentől a fejlesztői környezeten belül elérhető a kódminőség-ellenőrzés *valós időben*, warning-okkal jelzi a találatokat.
 
+Bővebben [itt](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/K%C3%B3dform%C3%A1z%C3%A1s)!
+
 ### Logolás
 
 [Logger használata](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Logol%C3%A1s)
