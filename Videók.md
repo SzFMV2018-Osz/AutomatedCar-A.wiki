@@ -10,3 +10,4 @@ Itt megtalálhatók a harmadik sprintben megvalósítandó vezetéstámogató fu
 Ez pedig csak lazán kapcsolódó érdekesség:
 
 * [Hyundai - The Empty Car Convoy](https://www.youtube.com/watch?v=Xbjdmw8D9-Y)
+* szintén a „fun” kategóriában a [Nissan Parking Pilot inspirálta helyére ”parkoló” papucsa](https://youtu.be/tazFfEP_NcY)
