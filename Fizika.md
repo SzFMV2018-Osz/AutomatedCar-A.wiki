@@ -9,6 +9,20 @@ Szintén hasznos lehet még [ezen írás](http://www.iforce2d.net/b2dtut/top-dow
 * http://gamedev.stackexchange.com/questions/50022/typical-maximum-steering-angle-of-a-real-car
 * http://engineeringdotnet.blogspot.hu/2010/04/simple-2d-car-physics-in-games.html
 
+![](https://i.stack.imgur.com/DQsP9.png)
+
+A fordulókör sugarának kiszámításához a fönti linkből származó képlet használható:
+
+> atan(wheelbase / (turning circle - car width)) = angle
+
+A [`car_2_white.png`](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/resources/car_2_white.png) esetében a szélesség kb. 90px, a tengelytáv kb. 130px-nek tekinthető. Tegyük fel, hogy maximum 60°-ban kormányozható, ekkor a fordulókör sugara:
+
+> - atan(130px / (r - 90px)) = 60°
+>
+> - tan(60) = 130/(r-90)
+> - r = 130/tan(60) + 90
+> - r = ~165px
+
 **Figyelem, ezek lényegesen valósághűbb autó szimulálását tűzték ki célul mint ami itt minimálisan elvárt!**
 
 
