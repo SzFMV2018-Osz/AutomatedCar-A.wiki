@@ -5,7 +5,7 @@ Itt megtalálhatók a harmadik sprintben megvalósítandó vezetéstámogató fu
 - [Lane Keeping Assistant](https://www.youtube.com/watch?v=GdtVe1Pnayg)
 - [Parking Pilot](https://www.youtube.com/watch?v=HWMzP9HYNCQ)
 - [Még egy Parking Pilot video](https://www.youtube.com/watch?v=rYPby2ALLnE)
-- [Traffic Sign Recognition]( https://www.youtube.com/watch?v=_n9FkLZWBXo)
+- [Traffic Sign Recognition](https://www.youtube.com/watch?v=RFuUvqxbuSc)
 
 Ez pedig csak lazán kapcsolódó érdekesség:
 
