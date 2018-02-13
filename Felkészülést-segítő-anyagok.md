@@ -39,6 +39,10 @@ Alább néhány, az interneten az ismert kulcsszavak alapján könnyen (legaláb
 - [Code smells](https://blog.codinghorror.com/code-smells/)
 - [Continuous Integration](https://martinfowler.com/articles/continuousIntegration.html)
 
+## Javasolt (fel)készülési módszer
+
+Mivel a diákat nem adjuk ki, célszerű jegyzetelni: **címszavakat**, **fogalmakat** leírni. Nem a diát kell lekörmölni, annak nincs értelme! Óra után (az óra hetében), ezekre rákeresni (pl. Google), illetve elolvasni az fönt elhelyezett anyagokat. A ZH előtti estén nem lehet ezt feldolgozni. 
+
 ## Egyéb
 
 Ezen anyagok nem képezik részét a ZH-n számon kért ismereteknek, ám úgy gondolom, hogy érdemes elolvasni és elgondolkodni rajtuk mindenkinek, aki a szoftverfejlesztést komolyabban gondolja puszta kreditszerzésnél.
