@@ -54,6 +54,10 @@
 - [ ] fék- és gázpedál valamint a kormány sem binárisan működik, a billentyű nyomva tartás idejétől függ az input intenzitása
 - [ ] fék- és gázpedál valamint a kormány is fokozatosan áll vissza alaphelyzetbe a billentyű felengedésével
 - [ ] az automata váltó 4 „fokozata” szabályozható
+- [ ] ACC: Állítható céltávolság (T jelű gombbal, körkörösen 0.8/1/1.2/1.4 másodperc)
+- [ ] ACC: Állítható célsebesség (+/- gombbal, 30-160, 5-ös lépésközzel), és kijelzése
+- [ ] Lane Keeping bekapcsolás
+- [ ] PArkig pilot bekapcsolás
 
 ### Megjegyzések
 
