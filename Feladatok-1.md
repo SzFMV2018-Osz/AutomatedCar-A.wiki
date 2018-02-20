@@ -1,56 +1,24 @@
-## XML beolvasás
+## Világ(modell) kialakítás a leíró XML beolvasásával
 
 * Input: generált világot leíró XML
-* Output: objektumlista mérettel, pozícióval, orientációval, típussal
-* Assignee: [Team2](https://github.com/orgs/SzFMV2018-Tavasz/teams/team2/members)
+* Output: Modellezett világ; Mozgó/álló, áthajtható, ütközhető, tömeggel, mérettel rendelkező objektumok, koordináta-rendszerben
+* Challenge: „mindenki erre vár”, az interfésznek mielőbb stabilnak kell lennie, akkor is, ha az implementáció még nincs meg
+* Assignee: [Team1](https://github.com/orgs/SzFMV2018-Tavasz/teams/team1/members)
+
 
 ### Definition of Done
 
 - [ ] Útelemek, fák, táblák egyéb XML-ben leírt objektumot felismerése, parse-olása
 - [ ] Minden feldolgozott objektum rendelkezzen pozíció, orientáció, típusadatokkal
 - [ ] Heterogén kollekció lehetőségének biztosítása
+- [ ] Hierarchikus objektummodell a világ leírására
+- [ ] A modell legyen felkészítve az XML-ből kiolvasott „statikus” objektumokon túl mozgó („dinamikus”) objektumok kezelésére is
+- [ ] A modell tegyen különbséget azon objektumok között amelyeknek egy jármű nekimehet és amelyeknek nem (fa vs. útelem)
 
 ### Megjegyzések
 
 * A kimenetként előállított objektumok lista akár lehet egy XmlObject lista, ahol az objektumok típusától függetlenül minden ilyenekben van tárolva, és majd a világ kialakításáért felelős csapat létrehozza belőlük a hierarchikus objektummodellt.
-
-Vagy lehetne már a másik csapattal közösen megoldani ezt, de közös lónak túros a háta...
-
-
-## Világ kialakítás
-
-* Input: XML-ből parse-olt objektumlista
-* Output: Modellezett világ; Mozgó/álló, áthajtható, ütközhető, tömeggel, mérettel rendelkező objektumok, koordináta-rendszerben
-* Assignee: [Team1](https://github.com/orgs/SzFMV2018-Tavasz/teams/team1/members)
-
-### Definition of Done
-
-- [ ] Hierarchikus objektummodell a világ leírására
-- [ ] A modell legyen felkészítve az XML-ből kiolvasott „statikus” objektumokon túl mozgó („dinamikus”) objektumok kezelésére is
-- [ ] A modell tegyen különbséget azon objektumok között amelyeknek egy jármű nekimehet és amenyeknek nem (fa vs. útelem)
-
-### Megjegyzések
-
-* Teljesen járható út, hogy a modell, az XML-ben található koordinátarendszerrel dolgozik, ebből adódóan minden számolás abban történik, csak a megjelenítés skálázza át. Vagy már beolvasáskor megtörténik egy koordinátatranszformáció és onnan tól kezdve minden azon történik. Utóbbi hátránya, hogy a megjelenítéstől (felbontás szinten) teszi függővé a szimulációt.
-
-
-## Világ populálása mozgó NPC objektumokkal
-
-* Input: Világmodell
-* Output: Mozgó/álló objektumok, gyalogosok, biciklisek, autók. Szkriptelt útvonalak, mozgások megvalósítása, a megvalósított objektumok a modellbe illesztése
-* Challenge: a világ kialaításának felelősével egyeztetés, NPC objektumok típusairól
-* Assignee: [Team7](https://github.com/orgs/SzFMV2018-Tavasz/teams/team7/members)
-
-### Definition of Done
-
-- [ ] NPC autó képes végigmenni a pályán: a kanyar előtt lelassít, sávban kanyarodik
-- [ ] Gyalogos oda-vissza átmegy a zebrán
-
-### Megjegyzések
-
-* Feltételezhető az NPC-k szabálykövető viselkedése: nem hajt gyorsan, nem tér le az útról, nem ütközik fának.
-* A gyalogoson -egyelőre- átmehet, nem kell ütközésnek minősíteni.
-* Az érdekes ugyanis az, hogy az egocar (vezérelt autó) hogyan viselkedik egy mozgó objektumra, másik autó (nem megy neki), gyalogos (nem üti el), az NPC-ket nem kell túlbonyolítani, ha marad idő, akkor az NPC jármű se üssön el gyalogost.
+* Teljesen járható út, hogy a modell, az XML-ben található koordinátarendszerrel dolgozik, ebből adódóan minden számolás abban történik, csak a megjelenítés skálázza át. Vagy már beolvasáskor megtörténik egy koordinátatranszformáció és onnantól kezdve minden azon történik. Utóbbi hátránya, hogy a megjelenítéstől (felbontás szinten) teszi függővé a szimulációt.
 
 
 ## Vizualizáció
@@ -58,7 +26,7 @@ Vagy lehetne már a másik csapattal közösen megoldani ezt, de közös lónak 
 * Input: Objektummodel (modellezett világ)
 * Output: Illeszkedő, résmentes "puzzle" megjelenítése, 24 FPS-el frissülő, folyamatos mozgás
 * Challenge: Az objektumtranszformációk megfelelő végrehajtása, az objektummodellért felelős csapattal egyeztetés az objektumok elérését illetően
-* Assignee: [Team5](https://github.com/orgs/SzFMV2018-Tavasz/teams/team5/members)
+* Assignee: [Team2](https://github.com/orgs/SzFMV2018-Tavasz/teams/team2/members)
 
 ### Definition of Done
 
@@ -76,13 +44,15 @@ Vagy lehetne már a másik csapattal közösen megoldani ezt, de közös lónak 
 
 ## Irányítás
 
-* Input: nincs, (illetve a billentyűzet)
+* Input: a billentyűzet
 * Output: PRND váltó(fel-le), gáz és fék 0-100 skála, kormányállás tetszőlegesen választott skála index, billentyűleütés alapján
-* Assignee: [Team4](https://github.com/orgs/SzFMV2018-Tavasz/teams/team4/members)
+* Assignee: [Team3](https://github.com/orgs/SzFMV2018-Tavasz/teams/team3/members)
 
 ### Definition of Done
 
 - [ ] a fék- és gázpedál állapota szabályozható
+- [ ] fék- és gázpedál valamint a kormány sem binárisan működik, a billentyű nyomva tartás idejétől függ az input intenzitása
+- [ ] fék- és gázpedál valamint a kormány is fokozatosan áll vissza alaphelyzetbe a billentyű felengedésével
 - [ ] az automata váltó 4 „fokozata” szabályozható
 
 ### Megjegyzések
@@ -96,7 +66,7 @@ Vagy lehetne már a másik csapattal közösen megoldani ezt, de közös lónak 
 * Input: az Ego objektum mozgásállapota, hozzá kapcsolódó adatok
 * Output: Fordulatszám, sebesség, kormány, gáz, fék, sebességváltó állása, irányjelző visszajelző, kocsi pozíció megjelenítése (x, y koordináta, az autó rajzolását a vizualizáció végzi, ez egy debug funkció)
 * Challenge: egyeztetés a fordulatszámról, pozícióról, vizualizációról a komponens beépítéséről
-* Assignee: [Team6](https://github.com/orgs/SzFMV2018-Tavasz/teams/team6/members)
+* Assignee: [Team4](https://github.com/orgs/SzFMV2018-Tavasz/teams/team4/members)
 
 ### Definition of Done
 
@@ -111,17 +81,18 @@ Vagy lehetne már a másik csapattal közösen megoldani ezt, de közös lónak 
 
 ### Megjegyzések
 
-* Elegendő az értékek szöveges kiírása, nem szükséges megcsinálni egy analóg sebesség-, fordulatszámkijelzőt. Csak ha marad rá idő és érdeklődés.
+* Elegendő az értékek szöveges kiírása, nem szükséges megcsinálni egy analóg sebesség-, fordulatszámkijelzőt. De szívesen látunk ilyen - akár kész komponensből beillesztve.
 * A programlaknak az alábbi módon kell kinéznie. A kezdeti kód ezt a felosztást már támogatja, tartalmaz két JPanel-t, ebből a `Dashboard`re kell a világ objektumait kirajzolni.
     ![gui_plan](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/gui_plan.png)
 * Az IntelliJ IDEA GUI Designer-e *nem* használható!
+
 
 ## Hajtáslánc
 
 * Input: HMI-ről sebességváltó, gáz- és fékpedál állása
 * Output: Sebességváltó állásától függő mozgásállapot (vagy nem-mozgás) megvalósítása (PRND). Gyorsulás/lassulás számítása gáz/fék alapján.
-* Challenge: Team3-mal egyeztetés a mozgásvektor befolyásolásáról
-* Assignee: [Team8](https://github.com/orgs/SzFMV2018-Tavasz/teams/team8/members)
+* Challenge: Team6-tal egyeztetés a mozgásvektor befolyásolásáról
+* Assignee: [Team5](https://github.com/orgs/SzFMV2018-Tavasz/teams/team5/members)
 
 ### Definition of Done
 
@@ -135,9 +106,9 @@ Vagy lehetne már a másik csapattal közösen megoldani ezt, de közös lónak 
 ## Kormányzás
 
 * Input: HMI-ről kormányállás, Motor csapattól gyorsulás/lassulás
-* Output: Teljes mozgásvektor meghatározása, ez alapján az egocar pozíciófrissítése a világban.
-* Challenge: Team8-cal csapattal egyeztetés a mozgásvektor befolyásolásáról
-* Assignee: [Team3](https://github.com/orgs/SzFMV2018-Tavasz/teams/team3/members)
+* Output: Teljes mozgásvektor meghatározása, ez alapján az _egocar_ pozíciófrissítése a világban.
+* Challenge: Team5-tel csapattal egyeztetés a mozgásvektor befolyásolásáról
+* Assignee: [Team6](https://github.com/orgs/SzFMV2018-Tavasz/teams/team6/members)
 
 ### Definition of Done
 
@@ -147,4 +118,24 @@ Vagy lehetne már a másik csapattal közösen megoldani ezt, de közös lónak 
 
 ### Megjegyzések
 
-* A pozíciófrissítést egy folyamatos mozgáshoz kell megoldani, a megjelenítés 24 FPS-sel frissül, ehhez igazodva az inputokból folyamatosan kell számítani a következő időpillantra vonatkozó pozíciókat
+* A pozíciófrissítést egy folyamatos mozgáshoz kell megoldani, a megjelenítés 24 FPS-sel frissül, ehhez igazodva az inputokból folyamatosan kell számítani a következő időpillanatra vonatkozó pozíciókat
+
+***
+
+## Világ populálása mozgó NPC objektumokkal
+
+* Input: Világmodell
+* Output: Mozgó/álló objektumok, gyalogosok, biciklisek, autók. Szkriptelt útvonalak, mozgások megvalósítása, a megvalósított objektumok a modellbe illesztése
+* Challenge: a világ kialakításának felelősével egyeztetés, NPC objektumok típusairól, kezdetben nincs visszajelzés
+* Assignee: ???
+
+### Definition of Done
+
+- [ ] NPC autó képes végigmenni a pályán: a kanyar előtt lelassít, sávban kanyarodik
+- [ ] Gyalogos oda-vissza átmegy a zebrán
+
+### Megjegyzések
+
+* Feltételezhető az NPC-k szabálykövető viselkedése: nem hajt gyorsan, nem tér le az útról, nem ütközik fának.
+* A gyalogoson -egyelőre- átmehet, nem kell ütközésnek minősíteni.
+* Az érdekes ugyanis az, hogy az _egocar_ (vezérelt autó) hogyan viselkedik egy mozgó objektumra, másik autó (nem megy neki), gyalogos (nem üti el), az NPC-ket nem kell túlbonyolítani, ha marad idő, akkor az NPC jármű se üssön el gyalogost.
