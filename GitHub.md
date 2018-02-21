@@ -49,6 +49,8 @@ A képen az  létható, hogy Hegedűs kolléga a `master` azon állapotában ír
 ![GH web editor](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/conflict_web_editor2.png)
 ![conflict resolved](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/conflict_mark_resolved.png)
 
+**További tippek a témában**: https://stackoverflow.com/questions/161813/how-to-resolve-merge-conflicts-in-git
+
 Ekkor a GH azt mutatja, hogy nincs ütközés, de review szükséges (ha nem is volt ütközés, akkor innen indul a történet).
 
 ### Lokális szerkesztő
