@@ -36,6 +36,8 @@ Előfordulhat, hogy a git nem tudja feloldani a változtatásokat és emberi bea
 
 Ezen belül is egyszerűbb esetekben a GH felajánlja a webes szerkesztőjét, de összetettebb esetekben ki kell checkolni az adott ágat és „kézzel” (editorral) feloldani helyzetet.
 
+**Fontos!** A masterbe nem fogadunk el olyan PR-et, amelyben ütközés van, mivel jellemzően nem tudjuk eldönteni, hogy melyik változat fele meg „az utoljára megbeszélteknek”.
+
 ### Webes szerkesztő
 
 A képen az  létható, hogy Hegedűs kolléga a `master` azon állapotában írta be a nevét, amikor a 64. sor volt az utolsó. Időközben egyéb PR-eket is elfogadtam így a git nem tudja, hogy a 68-73. sorokat kell megtartani vagy a 66.-at (ennek szintaktikáját látni a „kacsacsőrökkel”).
@@ -48,6 +50,16 @@ A képen az  létható, hogy Hegedűs kolléga a `master` azon állapotában ír
 ![conflict resolved](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/conflict_mark_resolved.png)
 
 Ekkor a GH azt mutatja, hogy nincs ütközés, de review szükséges (ha nem is volt ütközés, akkor innen indul a történet).
+
+### Lokális szerkesztő
+
+Ha a GH webes felületén nem engedi az ütközés feloldását, akkor lokálisan kell. Az IDEA pl. az alábbi három paneles megoldást kínálja. Csak rá kell kattintgatni arra, amelyiket meg akarjuk tartani (vagy kézzel összemásolni mint a fönti példa esetében). 
+
+Ha valaki parancssorból intézi, akkor a beállított editorral nyitja meg (vi, nano, stb.) és szintaktikailag ugyanazt a megoldást kapja mint a webes editor esetében.
+
+![](http://www.tilcode.com/wp-content/uploads/2015/09/intellij_merge_conflict_tool.png)
+
+### Review
 
 ![review required](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/review_required.png)
 
