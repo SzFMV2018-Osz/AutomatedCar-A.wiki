@@ -77,7 +77,7 @@
 - [ ] Megjelenik a fordulatszám mint „analóg óra”
 - [ ] Megjelenik a sebesség mint „analóg óra”
 - [ ] Megjelenik a kormányállás
-- [ ] Megjelenik a gáz, fék állapota (szövegesen)
+- [ ] Megjelenik a gáz, fék állapota (progressbar)
 - [ ] Megjelenik a sebességváltó állása (szövegesen)
 - [ ] Irányjelző visszajelző (egy-egy nyíl kirajzolva)
 - [ ] Kocsi pozíció megjelenítése (x, y koordináta debug céllal, szövegesen)
