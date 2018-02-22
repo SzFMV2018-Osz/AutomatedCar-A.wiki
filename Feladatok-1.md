@@ -74,18 +74,23 @@
 
 ### Definition of Done
 
-- [ ] Megjelenik a fordulatszám
-- [ ] Megjelenik a sebesség
+- [ ] Megjelenik a fordulatszám mint „analóg óra”
+- [ ] Megjelenik a sebesség mint „analóg óra”
 - [ ] Megjelenik a kormányállás
-- [ ] Megjelenik a gáz, fék
-- [ ] Megjelenik a sebességváltó állása
-- [ ] Irányjelző visszajelző
-- [ ] Kocsi pozíció megjelenítése (x, y koordináta debug céllal)
-- [ ] Vezetéstámogató funkciók visszajelzései
+- [ ] Megjelenik a gáz, fék állapota (szövegesen)
+- [ ] Megjelenik a sebességváltó állása (szövegesen)
+- [ ] Irányjelző visszajelző (egy-egy nyíl kirajzolva)
+- [ ] Kocsi pozíció megjelenítése (x, y koordináta debug céllal, szövegesen)
+- [ ] Vezetéstámogató funkciók visszajelzései és kapcsolói
+    - egy-egy gomb +/- léptető az ACC limit léptetéséhez (idő és sebesség)
+    - egy-egy gomb a parking pilot és a lane keeping rendszerek be/kikapcsolásához (a gomb ezt jelezze)
+    - az utolsó látott tábla megjelenítés
 
 ### Megjegyzések
 
-* Elegendő az értékek szöveges kiírása, nem szükséges megcsinálni egy analóg sebesség-, fordulatszámkijelzőt. De szívesen látunk ilyen - akár kész komponensből beillesztve.
+* Az utoljára látott táblához szükséges biztosítani egy interfészt, amely segítségével a funkció egyetlen hívással beállíthatja a képet
+* A fordulatszám és a sebesség megjelenése „analóg óraként” történjen, de nem kell újra feltalálni a kereket.
+* a funkciókapcsolók értelemszerűen jelenleg még nem kapcsolnak majd semmit, de váltsanak ki egy eseményt, amelyről log bejegyzés szülessen. Ez példaként szolgál majd a későbbiekben a funkciókat fejlesztő csapatoknak, hogy önállóan integrálhassák a munkájukat.
 * A programlaknak az alábbi módon kell kinéznie. A kezdeti kód ezt a felosztást már támogatja, tartalmaz két JPanel-t, ebből a `Dashboard`re kell a világ objektumait kirajzolni.
     ![gui_plan](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/gui_plan.png)
 * Az IntelliJ IDEA GUI Designer-e *nem* használható!
