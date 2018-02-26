@@ -26,7 +26,8 @@ Az elkészült UML az XML-ek feldolgozásához:
 
 Point osztály: Az egyes pozíciók eltárolásához szükséges osztály. Példány létrehozásakor a konstruktornak át kell adni egy x (float), valamint egy y(float) pozíciót, amelyek értékei később lekérdezhetőek (get), valamint módosíthatóak (set).
 
-XMLObject osztály: 
+XMLObject osztály:
+
 Adattagok:
 * type: ez írja le az objektum típusát, amely egyben megegyezik a megjelenítendő kép nevével is. (út, autó, bokor, stb...)
 * location: Egy Point típusú változó, amely az objektum aktuális helyzetét tárolja.
