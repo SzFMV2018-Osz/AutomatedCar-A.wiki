@@ -101,7 +101,7 @@ Az elkészült UML az XML-ek feldolgozásához:
 
 ## Hajtáslánc
 
-* Input: HMI-ről sebességváltó, gáz- és fékpedál állása
+* Input: VFB-ról sebességváltó, gáz- és fékpedál állása (ezeket az input csapat állítja be)
 * Output: Sebességváltó állásától függő mozgásállapot (vagy nem-mozgás) megvalósítása (PRND). Gyorsulás/lassulás számítása gáz/fék alapján.
 * Challenge: Team6-tal egyeztetés a mozgásvektor befolyásolásáról
 * Assignee: [Team5](https://github.com/orgs/SzFMV2018-Tavasz/teams/team5/members)
