@@ -20,27 +20,6 @@
 * A kimenetként előállított objektumok lista akár lehet egy XmlObject lista, ahol az objektumok típusától függetlenül minden ilyenekben van tárolva, és majd a világ kialakításáért felelős csapat létrehozza belőlük a hierarchikus objektummodellt.
 * Teljesen járható út, hogy a modell, az XML-ben található koordinátarendszerrel dolgozik, ebből adódóan minden számolás abban történik, csak a megjelenítés skálázza át. Vagy már beolvasáskor megtörténik egy koordinátatranszformáció és onnantól kezdve minden azon történik. Utóbbi hátránya, hogy a megjelenítéstől (felbontás szinten) teszi függővé a szimulációt.
 
-## Megvalósítási modell
-Az elkészült UML az XML-ek feldolgozásához:
-![](http://www.kepfeltoltes.eu/images/hdd1/2018/02/26/857XMLObject_UML.jpg)
-
-Point osztály: Az egyes pozíciók eltárolásához szükséges osztály. Példány létrehozásakor a konstruktornak át kell adni egy x (float), valamint egy y(float) pozíciót, amelyek értékei később lekérdezhetőek (get), valamint módosíthatóak (set).
-
-XMLObject osztály:
-
-Adattagok:
-* type: ez írja le az objektum típusát, amely egyben megegyezik a megjelenítendő kép nevével is. (út, autó, bokor, stb...)
-* location: Egy Point típusú változó, amely az objektum aktuális helyzetét tárolja.
-* rotation: Ennek értéke megadja, hogy a kép hány **randián**nal lett elforgatva az eredeti állapotához képest.
-* IsMovingObject: boolean változó, amely megmutatja, hogy az adott objektum mozog-e a világban.
-* IsCanCollide: boolean változó, amely megmutatja, hogy az adott objektummal tud-e ütközni az autónk.
-
-Metódusok:
-* Az egyes adattagokhoz tartozó getter, valamint setter metódusok (Értelemszerűen, tehát ami a futás során nem változik, annak nincs setterje)
-* build: az osztály **statikus** metódusa, amely előállítja a vizualizáció számára az XMLObjecteket tartalmazó listát.
-* RadianCountingFromTransformationMatrix: Ez egy privát metódus amely segítségével a transzformációs mátrix tartalmát átszámítjuk radiánba.
-* XMLParser: Egy privát metódus, amely feldolgozza az XML tartalmát és előállít egy XMLObject típusú elemet.
-
 ## Vizualizáció
 
 * Input: Objektummodel (modellezett világ)
