@@ -19,6 +19,7 @@
 
 * A kimenetként előállított objektumok lista akár lehet egy XmlObject lista, ahol az objektumok típusától függetlenül minden ilyenekben van tárolva, és majd a világ kialakításáért felelős csapat létrehozza belőlük a hierarchikus objektummodellt.
 * Teljesen járható út, hogy a modell, az XML-ben található koordinátarendszerrel dolgozik, ebből adódóan minden számolás abban történik, csak a megjelenítés skálázza át. Vagy már beolvasáskor megtörténik egy koordinátatranszformáció és onnantól kezdve minden azon történik. Utóbbi hátránya, hogy a megjelenítéstől (felbontás szinten) teszi függővé a szimulációt.
+* Vonatkozó [wikioldal](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/A-virtu%C3%A1lis-vil%C3%A1g)
 
 ## Vizualizáció
 
@@ -111,6 +112,7 @@
 
 ### Megjegyzések
 
+* vonatkozó [wiki oldal](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Fizika)
 
 ## Kormányzás
 
@@ -128,6 +130,7 @@
 ### Megjegyzések
 
 * A pozíciófrissítést egy folyamatos mozgáshoz kell megoldani, a megjelenítés 24 FPS-sel frissül, ehhez igazodva az inputokból folyamatosan kell számítani a következő időpillanatra vonatkozó pozíciókat
+* vonatkozó [wiki oldal](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Fizika)
 
 ***
 
