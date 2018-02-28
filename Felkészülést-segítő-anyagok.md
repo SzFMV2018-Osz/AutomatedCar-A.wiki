@@ -13,6 +13,7 @@ Alább néhány, az interneten az ismert kulcsszavak alapján könnyen (legaláb
 - [Code review](https://smartbear.com/learn/code-review/what-is-code-review/)
 - [Scrum](http://www.scrumhub.com/scrum-guide/)
     - [PDF verzió](http://www.scrumguides.org/docs/scrumguide/v1/scrum-guide-us.pdf)
+    - [Scrum Master - Funny movie about The Power of Scrum](https://www.youtube.com/watch?v=P6v-I9VvTq4)
 - [Kanban](https://www.scrumhub.com/kanban-fundamentals/)
 - [The Rules of Extreme Programming](http://www.extremeprogramming.org/rules.html)
 - [TDD Laws](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd)
