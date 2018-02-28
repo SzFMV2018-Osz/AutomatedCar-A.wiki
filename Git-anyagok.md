@@ -23,6 +23,7 @@
 ### puskák PDF formátumban
 
 - https://education.github.com/git-cheat-sheet-education.pdf
+- https://about.gitlab.com/images/press/git-cheat-sheet.pdf
 - https://www.atlassian.com/dms/wac/images/landing/git/atlassian_git_cheatsheet.pdf
 
 ## Commit üzenetekről
