@@ -131,23 +131,3 @@
 
 * A pozíciófrissítést egy folyamatos mozgáshoz kell megoldani, a megjelenítés 24 FPS-sel frissül, ehhez igazodva az inputokból folyamatosan kell számítani a következő időpillanatra vonatkozó pozíciókat
 * vonatkozó [wiki oldal](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Fizika)
-
-***
-
-## Világ populálása mozgó NPC objektumokkal
-
-* Input: Világmodell
-* Output: Mozgó/álló objektumok, gyalogosok, biciklisek, autók. Szkriptelt útvonalak, mozgások megvalósítása, a megvalósított objektumok a modellbe illesztése
-* Challenge: a világ kialakításának felelősével egyeztetés, NPC objektumok típusairól, kezdetben nincs visszajelzés
-* Assignee: ???
-
-### Definition of Done
-
-- [ ] NPC autó képes végigmenni a pályán: a kanyar előtt lelassít, sávban kanyarodik
-- [ ] Gyalogos oda-vissza átmegy a zebrán
-
-### Megjegyzések
-
-* Feltételezhető az NPC-k szabálykövető viselkedése: nem hajt gyorsan, nem tér le az útról, nem ütközik fának.
-* A gyalogoson -egyelőre- átmehet, nem kell ütközésnek minősíteni.
-* Az érdekes ugyanis az, hogy az _egocar_ (vezérelt autó) hogyan viselkedik egy mozgó objektumra, másik autó (nem megy neki), gyalogos (nem üti el), az NPC-ket nem kell túlbonyolítani, ha marad idő, akkor az NPC jármű se üssön el gyalogost.
