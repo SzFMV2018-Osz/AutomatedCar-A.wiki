@@ -112,16 +112,21 @@ A  [wiki/Fizika](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Fizika) c
 
 * A háromszöget kirajzolása lehet sima vonal rajzolással
 
-## Táblafelismerő rendszer 
 
-A funkció lényegét bemutatja [ez a videó](https://www.youtube.com/watch?v=RFuUvqxbuSc). A kamera szenzorra támaszkodva a visszakapott objektumokból ki kell szűrni a táblákat és az aktuális érvényűt megjeleníteni a műszarfalon.
+## Világ populálása mozgó NPC objektumokkal
 
-* Input: kamera szenzor outputja (buszról olvasva)
-* Output: Aktuális tábla (buszra írva)
-* Challenge: Együttműködés a Team6-al; egyrészt mert övéké volt a műszerfal, másrészt meg övéké a kamera
-* Assignee: **Team 3**
+* Input: Világmodell
+* Output: Mozgó/álló objektumok, gyalogosok, biciklisek, autók. Szkriptelt útvonalak, mozgások megvalósítása, a megvalósított objektumok a modellbe illesztése
+* Challenge: a világ kialakításának felelősével egyeztetés, NPC objektumok típusairól, kezdetben nincs visszajelzés
+* Assignee: ???
 
 ### Definition of Done
 
-- [ ] Az utolsó látott releváns tábla megjelenik a HMI-n 
-- [ ] Az utolsó látott releváns tábla elérhető a buszon
+- [ ] NPC autó képes végigmenni a pályán: a kanyar előtt lelassít, sávban kanyarodik
+- [ ] Gyalogos oda-vissza átmegy a zebrán
+
+### Megjegyzések
+
+* Feltételezhető az NPC-k szabálykövető viselkedése: nem hajt gyorsan, nem tér le az útról, nem ütközik fának.
+* A gyalogoson -egyelőre- átmehet, nem kell ütközésnek minősíteni.
+* Az érdekes ugyanis az, hogy az _egocar_ (vezérelt autó) hogyan viselkedik egy mozgó objektumra, másik autó (nem megy neki), gyalogos (nem üti el), az NPC-ket nem kell túlbonyolítani, ha marad idő, akkor az NPC jármű se üssön el gyalogost.
