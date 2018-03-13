@@ -18,7 +18,7 @@ Minden szenzor látómezeje egy háromszög. Tetszőlegesen definiálható háro
 Park pilot alapjául szolgáló Ultrasonic Sensor array szimulációjának implementálása. 
 
 * Input: világmodell, a [referencia architektúra](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Referencia-architekt%C3%BAra) alapján közvetlen interfész, ezen dolgozik a **Team 1**
-* Assignee: **Team 7**
+* Assignee: **Team **
 
 ### Definition of Done
 
@@ -32,7 +32,7 @@ Park pilot alapjául szolgáló Ultrasonic Sensor array szimulációjának imple
 Adaptív sebességtartó, automata vészfékező alapjául szolgáló radar szenzor implementációja
 
 * Input: világmodell, a [referencia architektúra](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Referencia-architekt%C3%BAra) alapján közvetlen interfész, ezen dolgozik a **Team 1**
-* Assignee: **Team 8**
+* Assignee: **Team **
 
 ### Definition of Done
 
@@ -53,7 +53,7 @@ Adaptív sebességtartó, automata vészfékező alapjául szolgáló radar szen
 Sávtartó automatika és táblafelismerő alapjául szolgáló kamera szenzor implementációja. A Sávtartó automatika a nagyobb feladat, ugyanis meg kell tudni határozni a sávot. Az autó előtt levő pályaelemekből kiszámítani, hogy hol vannak a sávot meghatározó vonalak. A sávtartó automatikának arra lesz majd szüksége, hogy az autó közelít-e a sávját meghatározó felfestésekhez.
 
 * Input: világmodell, a [referencia architektúra](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Referencia-architekt%C3%BAra) alapján közvetlen interfész, ezen dolgozik a **Team 1**
-* Assignee: **Team 6**
+* Assignee: **Team **
 
 ### Definition of Done
 
@@ -77,7 +77,7 @@ Sávtartó automatika és táblafelismerő alapjául szolgáló kamera szenzor i
 
 * Input: világmodell
 * Output: esemény kiváltása ütközések bekövetkezésekor (ez írja le, hogy mik ütköztek); új mozgásállapot minden mozgó, ütköző objektumnak
-* Assignee: **Team 4**
+* Assignee: **Team **
 
 ### Definition of Done
 
@@ -100,7 +100,7 @@ A  [wiki/Fizika](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Fizika) c
 
 * Input: vezérelt autó
 * Output: 10 darab háromszög koordináta
-* Assignee: **Team 5**
+* Assignee: **Team **
 
 ### Definition of Done
 
@@ -116,17 +116,19 @@ A  [wiki/Fizika](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Fizika) c
 ## Világ populálása mozgó NPC objektumokkal
 
 * Input: Világmodell
-* Output: Mozgó/álló objektumok, gyalogosok, biciklisek, autók. Szkriptelt útvonalak, mozgások megvalósítása, a megvalósított objektumok a modellbe illesztése
-* Challenge: a világ kialakításának felelősével egyeztetés, NPC objektumok típusairól, kezdetben nincs visszajelzés
-* Assignee: ???
+* Output: Mozgó/álló objektumok, gyalogosok, (biciklisek,) autók. Szkriptelt útvonalak, mozgások megvalósítása, a megvalósított objektumok a modellbe illesztése
+* Challenge: a világ kialakításának felelősével egyeztetés, NPC objektumok típusairól
+* Assignee: **Team 6**
 
 ### Definition of Done
 
-- [ ] NPC autó képes végigmenni a pályán: a kanyar előtt lelassít, sávban kanyarodik
+- [ ] NPC autó képes végigmenni a pályán: a kanyar előtt lelassít, sávban maradva, _valósághűen_ kanyarodik
+    - legalább 1 autó képes körözni a pályán
 - [ ] Gyalogos oda-vissza átmegy a zebrán
 
 ### Megjegyzések
 
 * Feltételezhető az NPC-k szabálykövető viselkedése: nem hajt gyorsan, nem tér le az útról, nem ütközik fának.
 * A gyalogoson -egyelőre- átmehet, nem kell ütközésnek minősíteni.
+* Szkriptelt útvonal alatt azt értjük, hogy a világ koordinátáira építve bele van égetve a kódba (esetleg egy konfig fájlba), hogy az autó hogyan mozogjon. Például a parkoló mellől indul az úton megy fölfele (csökken az y koordinátája) a kanyar előtt (x,y) világkoordinátákat elérve lelassul, (x,y)' koordináták elérése esetén elkezd kanyarodni, a sávból nem tér ki, majd (x,y)" koordinátáig halad a fönti egyenesen. És így tovább.
 * Az érdekes ugyanis az, hogy az _egocar_ (vezérelt autó) hogyan viselkedik egy mozgó objektumra, másik autó (nem megy neki), gyalogos (nem üti el), az NPC-ket nem kell túlbonyolítani, ha marad idő, akkor az NPC jármű se üssön el gyalogost.
