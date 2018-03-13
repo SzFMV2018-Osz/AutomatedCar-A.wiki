@@ -23,9 +23,15 @@ Park pilot alapjául szolgáló Ultrasonic Sensor array szimulációjának imple
 ### Definition of Done
 
 - [ ] 8 db - elöl/hátul 4-4 - ultrahang szenzor, egyenként 3 méter látótávolsággal, 100° látószöggel
+- [ ] A 8 darab háromszög koordinátái az autó helyzetétől függően folyamatosan frissülnek
+- [ ] debug célra bekapcsolható módon ezek a háromszögek legyen kirajzolhatóak _zöld_ színnel
 - [ ] A látószög és távolság által meghatározott területen kérjék el az objektumokat
 - [ ] Határozzák meg a legközelebbi (ütközés szempontjából) objektum pozícióját, kiterjedését, távolságát
 
+### Megjegyzések
+
+* A  [wiki/Fizika](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Fizika) cikkében látotthoz hasonlóan meghatározni a „háromszögeket” (elhelyezni az autón).
+* A háromszöget kirajzolása lehet sima vonal rajzolással
 
 ## Radar szenzor
 
@@ -38,11 +44,15 @@ Adaptív sebességtartó, automata vészfékező alapjául szolgáló radar szen
 
 - [ ] 1 db, az autó első lökhárítója mögött elhelyezett radar szenzor
 - [ ] A látószög (60°) és távolság (200m) által meghatározott területen kérjék el az objektumokat
+- [ ] A háromszög koordinátái az autó helyzetétől függően folyamatosan frissülnek
+- [ ] debug célra bekapcsolható módon a háromszög legyen kirajzolhatóak _piros_ színnel
 - [ ] Határozzák meg a legközelebbi, sávon belüli (lateral offset alapján) objektum helyzetét
 - [ ] Az automata vészfékező számára releváns objektumok (az autó középvonala felé halad, látjuk) kiválogatása és visszaadása
 
 ### Megjegyzések
 
+* A  [wiki/Fizika](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Fizika) cikkében látotthoz hasonlóan meghatározni a „háromszöget” (elhelyezni az autón).
+* A háromszöget kirajzolása lehet sima vonal rajzolással
 * A vészfékezőnek majd ki kell tudnia számolni, hogy az akadály akkor is útban lesz-e még mire az autó odaér, ehhez szükséges az útban levő objektum távolsága és pozíciója (relatívan az autóhoz), ez minden ciklusban lefutva előállítja az objektum pl. gyalogos mozgásvektorát
     * ennek egy fa esetében is működnie kell, csak az nem mozog, mert nem Középföldén vagyunk
 * az ACC-hez el kell tudni dönteni, hogy pl. egy autó a vezérelt autó előtt halad
@@ -59,12 +69,16 @@ Sávtartó automatika és táblafelismerő alapjául szolgáló kamera szenzor i
 
 - [ ] 1 db, a szélvédő mögé elhelyezett kamera implementálása
 - [ ] A látószög és távolság által meghatározott területen kérje el az objektumokat
+- [ ] A háromszög koordinátái az autó helyzetétől függően folyamatosan frissülnek
+- [ ] debug célra bekapcsolható módon a háromszög legyen kirajzolható _kék_ színnel
 - [ ] Határozza meg a táblafelismerő szempontjából releváns objektumokat (táblákat) pozícióval és távolsággal
 - [ ] Határozza meg a sávtartó szempontjából releváns objektumokat (utak)
 - [ ] Határozza meg a sávot és számítsa ki a sáv változását (pl. kanyarodni fog, merre milyen szögben)
 
 ### Megjegyzés
 
+* A  [wiki/Fizika](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Fizika) cikkében látotthoz hasonlóan meghatározni a „háromszöget” (elhelyezni az autón).
+* A háromszöget kirajzolása lehet sima vonal rajzolással
 * A kamerának előre kell látnia, ha az út kanyarodni fog, azt is, hogy merre fog kanyarodni és erről a sávtartó automatikának használható információt kellene előállítani
 * A valóságban kiszámolják a pálya görbét, ezt itt oly módon lehetne megoldani, hogy a kanyar út elemekből (mint képekből) ki kell számolni az útelem sugarát, pontosabban sugarait (a 3 felfestés esetében egyet-egyet, ebből kettő határozza meg az autó sávját); az ábrán piros vonalak szemléltetik
 * Továbbá figyelik, hogy az autó hol lesz a következő időpillanatban (pl. másodperc múlva). Az ábrán a kék nyilak szemléltetik és ha ezek metszik a görbéket, akkor a sávtartó automatikának közbe kell avatkoznia (az ábra szerint balra kell kormányozni)
@@ -91,26 +105,6 @@ Sávtartó automatika és táblafelismerő alapjául szolgáló kamera szenzor i
 
 * Az NPC - NPC ütközés nem fontos, tehát NPC autó ha átmegy a gyalogoson nem kell, hogy kiváltson különösebb reakciót
 * Ugyanígy az NPC - tereptárgy ütközés sem túl magas prioritású, ugyanis ha az NPC jól van szkriptelve, nem fog letérni az útról és nekimenni a fának
-
-
-## Szenzor háromszög transzformáció
-
-A szenzor háromszög autóval együttes forgatásának megoldása mind a 10 szenzorra.
-A  [wiki/Fizika](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Fizika) cikkében látotthoz hasonlóan meghatározni a háromszögeket (elhelyezni az autón).
-
-* Input: vezérelt autó
-* Output: 10 darab háromszög koordináta
-* Assignee: **Team **
-
-### Definition of Done
-
-- [ ] A 10 darab háromszög koordinátái az autó helyzetétől függően folyamatosan frissülnek
-- [ ] debug célra bekapcsolható módon ezek a háromszögek legyen kirajzolhatóak
-- [ ] legyen kapcsolható (debug paraméterrel), hogy melyik szenzorok kerülnek kirajzolásra (kamera, radar, ultrahang szenzorok, mind)
-
-### Megjegyzés
-
-* A háromszöget kirajzolása lehet sima vonal rajzolással
 
 
 ## Világ populálása mozgó NPC objektumokkal
