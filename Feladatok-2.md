@@ -18,7 +18,7 @@ Minden szenzor látómezeje egy háromszög. Tetszőlegesen definiálható háro
 Park pilot alapjául szolgáló Ultrasonic Sensor array szimulációjának implementálása. 
 
 * Input: világmodell, a [referencia architektúra](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Referencia-architekt%C3%BAra) alapján közvetlen interfész, ezen dolgozik a **Team 1**
-* Assignee: **Team **
+* Assignee: **Team 4**
 
 ### Definition of Done
 
@@ -38,7 +38,7 @@ Park pilot alapjául szolgáló Ultrasonic Sensor array szimulációjának imple
 Adaptív sebességtartó, automata vészfékező alapjául szolgáló radar szenzor implementációja
 
 * Input: világmodell, a [referencia architektúra](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Referencia-architekt%C3%BAra) alapján közvetlen interfész, ezen dolgozik a **Team 1**
-* Assignee: **Team **
+* Assignee: **Team 3**
 
 ### Definition of Done
 
@@ -63,7 +63,7 @@ Adaptív sebességtartó, automata vészfékező alapjául szolgáló radar szen
 Sávtartó automatika és táblafelismerő alapjául szolgáló kamera szenzor implementációja. A Sávtartó automatika a nagyobb feladat, ugyanis meg kell tudni határozni a sávot. Az autó előtt levő pályaelemekből kiszámítani, hogy hol vannak a sávot meghatározó vonalak. A sávtartó automatikának arra lesz majd szüksége, hogy az autó közelít-e a sávját meghatározó felfestésekhez.
 
 * Input: világmodell, a [referencia architektúra](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Referencia-architekt%C3%BAra) alapján közvetlen interfész, ezen dolgozik a **Team 1**
-* Assignee: **Team **
+* Assignee: **Team 2**
 
 ### Definition of Done
 
@@ -91,7 +91,7 @@ Sávtartó automatika és táblafelismerő alapjául szolgáló kamera szenzor i
 
 * Input: világmodell
 * Output: esemény kiváltása ütközések bekövetkezésekor (ez írja le, hogy mik ütköztek); új mozgásállapot minden mozgó, ütköző objektumnak
-* Assignee: **Team **
+* Assignee: **Team 5**
 
 ### Definition of Done
 
