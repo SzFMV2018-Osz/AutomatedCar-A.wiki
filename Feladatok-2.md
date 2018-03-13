@@ -3,6 +3,7 @@
 Minden szenzor látómezeje egy háromszög. Tetszőlegesen definiálható háromszögbe eső objektumokat kell biztosítani a szenzorok számára (a háromszöget majd definiálják). Szenzorspecifikusan kell tudni vissza adni a kért háromszögbe eső objektumok közül azt, ami az egyes szenzort érdekelheti.
 
 * Input: világmodell
+* Output: A 10 darab szenzor számára elérhető interfész(ek), szenzorspecifikus viselkedéssel 
 * Assignee: **Team 1**
 
 ### Definition of Done
