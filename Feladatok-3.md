@@ -127,6 +127,22 @@ Automata vészfékező rendszer megvalósítása, maximum 9 m/s^2 lassulással
 
 ![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/radar_aeb.png)
 
+## Táblafelismerő rendszer 
+
+A funkció lényegét bemutatja [ez a videó](https://www.youtube.com/watch?v=RFuUvqxbuSc). A kamera szenzorra támaszkodva a visszakapott objektumokból ki kell szűrni a táblákat és az aktuális érvényűt megjeleníteni a műszarfalon.
+
+* Input: kamera szenzor outputja (buszról olvasva)
+* Output: Aktuális tábla (buszra írva)
+* Challenge: Együttműködés a Team6-al; egyrészt mert övéké volt a műszerfal, másrészt meg övéké a kamera
+* Assignee: **Team 3**
+
+### Definition of Done
+
+- [ ] Az utolsó látott releváns tábla megjelenik a HMI-n 
+- [ ] Az utolsó látott releváns tábla elérhető a buszon
+
+***
+
 ## Tolatóradar
 
 * Input: hátsó két ultrahang szenzor
