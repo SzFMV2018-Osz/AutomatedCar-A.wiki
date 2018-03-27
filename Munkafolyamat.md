@@ -12,6 +12,11 @@ A konkrét feladatmegoldáshoz az alábbi folyamat az elvárt:
     * what will realize the functions in the user story You have to recognize the (hidden?) functionality!
 * Requirement Specification:
     * what makes the component work as expected basically the Definition of Done for the component
+* Task Definition:
+    * add milestone (there is one for every sprint) to issue
+    * add assignee to issue
+    * add Definition of Done list to issue
+    * add project (there is one for every team) to issue
 
 ![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/proc2.png)
 
