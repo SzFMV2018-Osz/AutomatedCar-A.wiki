@@ -24,4 +24,4 @@ A bemutatás során, a `master` branchre befogadott kódot vesszük figyelembe.
 
 ## Zárthelyi
 
-Ismert, Moodle-ös teszt, 50 kérdéssel, erre 90 perc áll majd a rendelkezésre. Minden kérdéshez 4 válaszlehetőség, amelyek közül pontosan egy a helyes. A rendelkezésre álló idő alatt kérdéseket tetszőleges alkalommal felül lehet vizsgálni, a teszt „lezárása” után azonnal kiértékelésre is kerül.
+Ismert, Moodle-ös teszt, 50 kérdéssel, erre 90 perc áll majd a rendelkezésre. Minden kérdéshez 4 válaszlehetőség, amelyek közül pontosan egy a helyes. (Vannak „az alábbiak közül melyik NEM helyes” felépítésű kérdések is.) A rendelkezésre álló idő alatt kérdéseket tetszőleges alkalommal felül lehet vizsgálni, módosítani a teszt „lezárása” után azonnal kiértékelésre is kerül.
