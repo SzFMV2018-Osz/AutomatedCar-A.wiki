@@ -1,6 +1,7 @@
 A félév során a GitHubot használjuk a kód tárolására és a feladatok menedzselésére is.
 GitHub használatához segítség:
 
+- [**interaktív oktatófelület**](https://lab.github.com/)
 - https://help.github.com/
 - https://guides.github.com/
 
