@@ -13,7 +13,7 @@
 - [Git Notes for Professionals book](http://goalkicker.com/GitBook/)
     - haladókank, nem tanítja meg a git használatát, de probléma: megoldás alapon összefoglalja a használatának majd minden aspektusát (a Stackoverflow válaszok alapján) 
 - [Git könyv](https://git-scm.com/book/en/v2/)
-    - mindent tartalmaz a gitről
+    - mindent tartalmaz a gitről, gyakorlatilag a fejlesztők által írt dokumentáció
     - ["git branching in a nutshell"](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell) fejezete viszont minimum ajánlott
 - [Fork szinkronizálása](https://help.github.com/articles/syncing-a-fork/)
 
