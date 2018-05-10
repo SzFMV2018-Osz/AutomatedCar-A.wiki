@@ -15,7 +15,7 @@ Az órák keddenként a BA.F.06-ban vannak, neptun szerint 12:35-14:15 között 
 |11.|04. 24.|Összefoglalás, konzultáció, tárgy feedback|Retro + Pair programming
 |12.|05. 01.|_Rektori/dékáni szünet_
 |**13.**|**05. 08.**|**harmadik demo**/retrospektív|Coding Dojo, feedback
-|**14.**|**05. 15.**|**Zárthelyi dolgozat** ??:??-tól ??:??-ig (90 perc), _valamelyik_ labor
+|**14.**|**05. 15.**|**Zárthelyi dolgozat** 14:25-tól 16:05-ig (90 perc), 1.10 és 1.19 laborok
 
 ## Demók
 
