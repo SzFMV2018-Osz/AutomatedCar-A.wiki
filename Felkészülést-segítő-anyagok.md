@@ -62,7 +62,8 @@ Ezen anyagok nem képezik részét a ZH-n számon kért ismereteknek, ám úgy g
 - [Readme Driven Development](http://tom.preston-werner.com/2010/08/23/readme-driven-development.html)
     - Különösen ajánlom elolvasni, kb. egy oldal
 - [Acceptance Test Driven Development (ATDD)](http://www.methodsandtools.com/archive/archive.php?id=72)
-
+- [types vs. tests](https://www.destroyallsoftware.com/talks/ideology)
+    - video ~21 min
 
 ## Ajánlott olvasmányok 
 
