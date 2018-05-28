@@ -64,6 +64,7 @@ Ezen anyagok nem képezik részét a ZH-n számon kért ismereteknek, ám úgy g
 - [Acceptance Test Driven Development (ATDD)](http://www.methodsandtools.com/archive/archive.php?id=72)
 - [types vs. tests](https://www.destroyallsoftware.com/talks/ideology)
     - video ~21 min
+- https://dmerej.info/blog/post/trying-mypy/
 
 ## Ajánlott olvasmányok 
 
