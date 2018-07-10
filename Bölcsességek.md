@@ -1,4 +1,7 @@
-# [Zen of Python](https://www.python.org/dev/peps/pep-0020/)
+A designer knows he has achieved perfection not when there is nothing left to add, but when there is nothing left to take away.
+-- [Antoine de Saint-Exupéry](https://en.wikiquote.org/wiki/Antoine_de_Saint_Exup%C3%A9ry)
+
+# [Zen of Python](https://www.python.org/dev/peps/pep-0020/), by Tim Peters
 
 1. Beautiful is better than ugly.
 1. Explicit is better than implicit.
