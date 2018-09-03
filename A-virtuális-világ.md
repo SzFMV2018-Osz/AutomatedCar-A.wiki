@@ -1,8 +1,8 @@
 Az autónak egy virtuális tesztpályán kell végigmennie, amelyhez modellezni a világot. Két teszt pályát biztosítunk, egy egyszerűbbet és egy nagyobbat, bonyolultabbat. Alább látható az egyszerűbb.
 
-![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/test_world.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Osz/documentation/master/test_world.png)
 
-A fenti világ elemekből épül föl, amelyek között vannak egyenes útszakaszok, kanyarok (pl. 45° és 90°), T elágazás, gyalogos átkelő, közúti táblák, parkolók és fák. Mindezt [egy XML írja le](https://github.com/SzFMV2018-Tavasz/documentation/blob/master/resources/test_world.xml).
+A fenti világ elemekből épül föl, amelyek között vannak egyenes útszakaszok, kanyarok (pl. 45° és 90°), T elágazás, gyalogos átkelő, közúti táblák, parkolók és fák. Mindezt [egy XML írja le](https://github.com/SzFMV2018-Osz/documentation/blob/master/resources/test_world.xml).
 
 A számítógépes grafikában megszokott módon, a bal felső sarok jelenti az origót (0,0) koordinátát. Az x tengtely tehát jobbra haladva, az y tengely lefelé haladva növekszik. Így kell értelmezni az XML-t és ekképpen működik a megjelenítés is, hiszen a form bal felső sarkánál van a (0, 0) pont. Az alábbi kép [forrása](http://www.e-cartouche.ch/content_reg/cartouche/graphics/en/html/Screen_learningObject3.html).
 
@@ -28,26 +28,26 @@ Egy-egy objektum leírása a következőképpen néz ki:
 
 ## Az út elemek viszonyítási pontjai
 
-![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/90right.png) ![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/90left.png) 
+![](https://raw.githubusercontent.com/SzFMV2018-Osz/documentation/master/90right.png) ![](https://raw.githubusercontent.com/SzFMV2018-Osz/documentation/master/90left.png) 
 
-![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/45right.png) ![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/45left.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Osz/documentation/master/45right.png) ![](https://raw.githubusercontent.com/SzFMV2018-Osz/documentation/master/45left.png)
 
-![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/6right.png) ![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/6left.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Osz/documentation/master/6right.png) ![](https://raw.githubusercontent.com/SzFMV2018-Osz/documentation/master/6left.png)
 
-![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/tjunctionright.png)
-![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/tjunctionleft.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Osz/documentation/master/tjunctionright.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Osz/documentation/master/tjunctionleft.png)
 
-![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/straight.png)
-![](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/rotary.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Osz/documentation/master/straight.png)
+![](https://raw.githubusercontent.com/SzFMV2018-Osz/documentation/master/rotary.png)
 
-![2_crossroad_1](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/2_crossroad_1.png)
-![2_crossroad_2](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/2_crossroad_2.png)
+![2_crossroad_1](https://raw.githubusercontent.com/SzFMV2018-Osz/documentation/master/2_crossroad_1.png)
+![2_crossroad_2](https://raw.githubusercontent.com/SzFMV2018-Osz/documentation/master/2_crossroad_2.png)
 
 Minden itt fel nem sorolt esetben feltételezhető, hogy a bal felső sarok a viszonyítási pont.
 
 A mozgatásra szoruló elemek (vezérelt autó és NPC autók) nem képezik részét a világ leírásának, viszonyítási pontjuk nem definiált. A rendelkezésre bocsátott autó képek méretarányosak az összes többi objektummal. referenciapontnak célszerű a bal felső sarkot választani.
 
-A világhoz szükséges elemek [megtalálhatóak itt](https://github.com/SzFMV2018-Tavasz/documentation/tree/master/resources). Ezeket célszerű a `src/main/resources` mappába elhelyezni, és a [kiadott példa](https://github.com/SzFMV2018-Tavasz/AutomatedCar/blob/6784a1620dd1fa353cff6b339fed47e21a11a0ac/src/main/java/hu/oe/nik/szfmv/visualisation/CourseDisplay.java#L36) szerint hivatkozni.
+A világhoz szükséges elemek [megtalálhatóak itt](https://github.com/SzFMV2018-Osz/documentation/tree/master/resources). Ezeket célszerű a `src/main/resources` mappába elhelyezni, és a [kiadott példa](https://github.com/SzFMV2018-Osz/AutomatedCar/blob/6784a1620dd1fa353cff6b339fed47e21a11a0ac/src/main/java/hu/oe/nik/szfmv/visualisation/CourseDisplay.java#L36) szerint hivatkozni.
 
 ## Méretarány
 
@@ -57,6 +57,6 @@ A feladat megoldás során jellemzően valóságos mértékegységekben specifik
 
 ## Sávtartó automatika tesztelése
 
-A sávtartó automatika nem tesztelhető kanyarokban, ehhez ezért egy alább látható kinézetű pályaszakasz készült. Csak 6°-os és egyenes útszakaszból áll. [Az XML elérhető itt](https://raw.githubusercontent.com/SzFMV2018-Tavasz/documentation/master/resources/lane_keeping_test_world.xml).
+A sávtartó automatika nem tesztelhető kanyarokban, ehhez ezért egy alább látható kinézetű pályaszakasz készült. Csak 6°-os és egyenes útszakaszból áll. [Az XML elérhető itt](https://raw.githubusercontent.com/SzFMV2018-Osz/documentation/master/resources/lane_keeping_test_world.xml).
 
-![](https://github.com/SzFMV2018-Tavasz/documentation/blob/master/lka.png)
+![](https://github.com/SzFMV2018-Osz/documentation/blob/master/lka.png)
