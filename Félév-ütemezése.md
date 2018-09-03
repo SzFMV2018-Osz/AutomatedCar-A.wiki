@@ -1,21 +1,21 @@
-Az órák keddenként a BA.F.06-ban vannak, neptun szerint 12:35-14:15 között előadás és 14:25-16:05 között gyakorlat. (Ezek aránya és a szünet az aktuális előadásanyag és az igények szerint módosulhat). A gyakorlat nem labor! 	
+Az órák csütörtökönként a BA.F.02-ben vannak, neptun szerint 08:00-10:35 között előadás és 10:45-11:30 között gyakorlat. (Ezek aránya és a szünet az aktuális előadásanyag és az igények szerint módosulhat). A gyakorlat nem labor! 	
 
 |hét    |dátum        |előadás|gyakorlat|
 |------:|:-----------:|:-----:|:-------:|
-| 1.|02. 13.|Bevezető, áttekintés; aSpice alapok|Git, GitHub, IDEA ismertetés (TDD katán keresztül), csapatsorsolás
-| 2.|02. 20.|Agile/Scrum, [első feladat kiadás](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Feladatok-1)|Sprint Planning, Task Definition Workshop, Team commitment, Scheduling
-| 3.|02. 27.|Napi munka, verziókezelők|Branch review, status review, standup (did, will, blocking)
-| 4.|03. 06.|Unit Testing|Status review, standup, TDD kata
-| **5.**|**03. 13.**|**első demo**/retrospektív, [második feladat kiadás](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Feladatok-2)|Sprint planning, Task Definition Workshop, Team commitment, Scheduling
-| 6.|03. 20.|Legacy Code, SOLID|Refactoring gyakorlat egy előre előkészített példán
-| 7.|03. 27.|Review|Random code review egy tetszőleges elfogadott pull requestből
-| 8.|04. 03.|_Rektori/dékáni szünet_
-| **9.**|**04. 10.**|**második demo**/retrospektív, [harmadik feladat kiadás](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Feladatok-3)|Sprint planning, Task Definition Workshop, Team commitment, Scheduling
-|10.|04. 17.|Continous Integration|Set up a CI script running all implemented unit tests
-|11.|04. 24.|Összefoglalás, konzultáció, tárgy feedback|Retro + Pair programming
-|12.|05. 01.|_Rektori/dékáni szünet_
-|**13.**|**05. 08.**|**harmadik demo**/retrospektív|Coding Dojo, feedback
-|**14.**|**05. 15.**|**Zárthelyi dolgozat** 14:25-tól 16:05-ig (90 perc), 1.10 és 1.19 laborok
+| 1.|09. 13.|Bevezető, áttekintés; aSpice alapok|Git, GitHub, IDEA ismertetés (TDD katán keresztül), csapatsorsolás
+| 2.|09. 20.|Agile/Scrum, [első feladat kiadás](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Feladatok-1)|Sprint Planning, Task Definition Workshop, Team commitment, Scheduling
+| 3.|09. 27.|Napi munka, verziókezelők|Branch review, status review, standup (did, will, blocking)
+| 4.|10. 04.|Unit Testing|Status review, standup, TDD kata
+| **5.**|**10. 11.**|**első demo**/retrospektív, [második feladat kiadás](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Feladatok-2)|Sprint planning, Task Definition Workshop, Team commitment, Scheduling
+| 6.|10. 18.|Legacy Code, SOLID|Refactoring gyakorlat egy előre előkészített példán
+| 7.|10. 25.|Review|Random code review egy tetszőleges elfogadott pull requestből
+| 8.|11. 01.|_Rektori/dékáni szünet_
+| **9.**|**11. 08.**|**második demo**/retrospektív, [harmadik feladat kiadás](https://github.com/SzFMV2018-Tavasz/AutomatedCar/wiki/Feladatok-3)|Sprint planning, Task Definition Workshop, Team commitment, Scheduling
+|10.|11. 15.|Continous Integration|Set up a CI script running all implemented unit tests
+|11.|11. 22.|_Rektori/dékáni szünet_
+|12.|11. 29.|Összefoglalás, konzultáció, tárgy feedback|Retro + Pair programming
+|**13.**|**12. 06.**|**harmadik demo**/retrospektív|Coding Dojo, feedback
+|**14.**|**12. 13.**|**Zárthelyi dolgozat** ??:??-tól ??:??-ig (90 perc), 1.?? és 1.?? laborok
 
 ## Demók
 
