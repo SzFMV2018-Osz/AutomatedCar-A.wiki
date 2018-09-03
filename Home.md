@@ -1,4 +1,4 @@
-# Szoftverfejlesztés multinacionális vállalatoknál 2018 tavasz
+# Szoftverfejlesztés multinacionális vállalatoknál 2018 ősz
 
 Az előadások során vetített diák _nem_ kerülnek kiadásra! Ez a wiki szolgál jegyzetként!
 
